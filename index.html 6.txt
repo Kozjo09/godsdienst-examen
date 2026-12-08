@@ -1,0 +1,2030 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Het is schoon een goed mens te zijn — Samenvatting, Grote Toets & Gratis AI</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#172554',
+            },
+            warm: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Subtiele custom scrollbar en overgangen */
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .tab-active {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.22);
+    }
+    .tab-inactive {
+      background-color: #ffffff;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+    }
+    .tab-inactive:hover {
+      background-color: #f1f5f9;
+    }
+    .prose-card h3 {
+      scroll-margin-top: 6rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Sticky Navigatiebalk -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">
+            Godsdienst 5de jaar
+          </span>
+          <h1 class="font-serif text-lg sm:text-xl font-bold text-slate-900 leading-tight mt-0.5">
+            Het is schoon een goed mens te zijn
+          </h1>
+        </div>
+        <!-- Live Score Badge op mobiel -->
+        <div id="mobile-score-pill" class="md:hidden bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700">
+          Toets: <span id="score-display-mobile" class="text-brand-700 font-bold">0 / 45</span>
+        </div>
+      </div>
+
+      <!-- Hoofdtabbladen -->
+      <nav class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0" aria-label="Hoofdnavigatie">
+        <button onclick="switchTab('summary')" id="nav-summary" class="tab-active px-4 py-2.5 rounded-xl text-sm font-semibold transition whitespace-nowrap cursor-pointer">
+          1. Mega Samenvatting
+        </button>
+        <button onclick="switchTab('quiz')" id="nav-quiz" class="tab-inactive px-4 py-2.5 rounded-xl text-sm font-semibold transition whitespace-nowrap cursor-pointer">
+          2. Grote Toets (45 vragen)
+        </button>
+        <button onclick="switchTab('ai')" id="nav-ai" class="tab-inactive px-4 py-2.5 rounded-xl text-sm font-semibold transition whitespace-nowrap cursor-pointer flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          3. Gratis AI Coach
+        </button>
+      </nav>
+
+      <!-- Live Score Badge op desktop -->
+      <div class="hidden md:flex items-center gap-2 bg-slate-100 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700">
+        <span>Toetsscore:</span>
+        <span id="score-display-desktop" class="text-brand-700 font-bold text-sm">0 / 45</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hoofdinhoud -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- ===================================================================== -->
+    <!-- SECTIE 1: MEGA GROTE EN DUIDELIJKE SAMENVATTING                          -->
+    <!-- ===================================================================== -->
+    <section id="section-summary" class="space-y-8">
+      <!-- Introductiebanner + Zoekbalk -->
+      <div class="bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+        <div class="max-w-3xl">
+          <p class="text-amber-300 font-semibold text-sm uppercase tracking-wider mb-2">
+            Volledige examenbundel • Alle 4 presentaties geïntegreerd
+          </p>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold leading-tight mb-3">
+            Over de complexiteit tussen goed en kwaad
+          </h2>
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+            Deze uitgebreide samenvatting bundelt elk begrip, model, praktijkvoorbeeld, experiment en levensverhaal uit de vier lespresentaties: <strong>Op zoek naar het goede &amp; optieken</strong>, <strong>Het geweten &amp; Kohlberg</strong>, <strong>Pater Damiaan</strong> en <strong>De complexiteit van het kwade</strong>.
+          </p>
+        </div>
+
+        <!-- Zoek- en filterbalk in de samenvatting -->
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <input
+            type="text"
+            id="summary-search"
+            oninput="filterSummary()"
+            placeholder="Zoek snel een begrip (bv. Kohlberg, depersonalisering, Damiaan, donuteconomie, Milgram)..."
+            class="w-full sm:max-w-lg px-4 py-3 rounded-xl bg-white text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+          />
+          <button
+            onclick="document.getElementById('summary-search').value=''; filterSummary();"
+            class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition cursor-pointer"
+          >
+            Wis zoekopdracht
+          </button>
+        </div>
+
+        <!-- Snelkoppelingen naar de 4 grote delen -->
+        <div class="mt-6 flex flex-wrap gap-2 text-xs sm:text-sm">
+          <a href="#deel-1" class="bg-white/15 hover:bg-white/25 px-3.5 py-2 rounded-xl font-medium transition">Deel 1: Ethiek, Optieken &amp; Duurzaamheid</a>
+          <a href="#deel-2" class="bg-white/15 hover:bg-white/25 px-3.5 py-2 rounded-xl font-medium transition">Deel 2: Geweten, Kohlberg &amp; Samaritaan</a>
+          <a href="#deel-3" class="bg-white/15 hover:bg-white/25 px-3.5 py-2 rounded-xl font-medium transition">Deel 3: Pater Damiaan (Molokai)</a>
+          <a href="#deel-4" class="bg-white/15 hover:bg-white/25 px-3.5 py-2 rounded-xl font-medium transition">Deel 4: Benaderingen &amp; Mechanismen van het Kwade</a>
+        </div>
+      </div>
+
+      <!-- Geen zoekresultaten melding -->
+      <div id="no-search-results" class="hidden bg-amber-50 border border-amber-200 text-amber-900 p-6 rounded-2xl text-center">
+        Geen onderdelen gevonden voor deze zoekterm. Probeer een ander sleutelwoord of wis de zoekopdracht.
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- DEEL 1: OP ZOEK NAAR HET GOEDE, OPTIEKEN & ETHISCH ONDERNEMEN       -->
+      <!-- =================================================================== -->
+      <article id="deel-1" class="summary-block bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm prose-card space-y-6">
+        <div class="border-b border-slate-200 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full">
+            Presentatie 1 • Basisbegrippen van de ethiek
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+            1. Op zoek naar het goede, optieken &amp; waardenconflicten
+          </h3>
+        </div>
+
+        <!-- 1.1 Goed en kwaad in het dagelijks leven en de wereld -->
+        <div class="space-y-3">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.1</span>
+            Goed en kwaad in het alledaagse leven en de wereld
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            Goed en kwaad zijn geen verre, theoretische begrippen; we komen ze elke dag tegen in onze directe omgeving én in het wereldnieuws.
+          </p>
+          <div class="grid md:grid-cols-3 gap-4">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <p class="font-bold text-slate-900 mb-1">Alledaagse situaties</p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Kleine keuzes tussen mensen: roddelen over een vriend, zonder vragen iemands colaflesje uitdrinken of flirten met de vriendin van een ander (kwaad/kwetsend) tegenover iemands fietsband herstellen, een bureau opruimen of een oudere vrouw helpen oversteken (goed/zorgzaam).
+              </p>
+            </div>
+            <div class="bg-rose-50/70 border border-rose-200 rounded-2xl p-4">
+              <p class="font-bold text-rose-900 mb-1">Slechte kanten in de wereld</p>
+              <p class="text-sm text-rose-800 leading-relaxed">
+                Via de media zien we dagelijks veel slechtheid en lijden: zwaarbewapend drugsgeweld (zoals <em>Narcos</em> in een Gelders dorp), verwoestende overstromingen, natuurrampen en extreme bosbranden of luchtvervuiling.
+              </p>
+            </div>
+            <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4">
+              <p class="font-bold text-emerald-900 mb-1">Goedheid als tegenwicht</p>
+              <p class="text-sm text-emerald-800 leading-relaxed">
+                Tegelijkertijd is er overal goedheid zichtbaar: initiatieven zoals de <em>Dag van de Goede Daad</em> ("Wie reik jij vandaag de hand?"), duizenden vrijwilligers die het verschil maken, en 11.500 voetbalouders die de gedragscode van Voetbal Vlaanderen ondertekenen voor respect langs het veld.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1.2 Wat is ethiek? -->
+        <div class="space-y-3 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.2</span>
+            Wat is ethiek? (De 5 centrale vragen)
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            <strong>Ethiek</strong> (of moraalfilosofie) is het systematisch en kritisch nadenken over goed en kwaad, over wat menswaardig handelen is en welke waarden en normen ons gedrag sturen. De ethiek stelt vijf fundamentele vragen:
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-3 text-sm">
+            <li class="bg-brand-50/60 border border-brand-100 p-3.5 rounded-xl">
+              <strong class="text-brand-900">1. Wie bepaalt wat goed en kwaad is?</strong><br />
+              <span class="text-slate-700">Is dat een goddelijke instantie, de overheid/wet, de samenleving, onze opvoeding of ons eigen kritisch verstand?</span>
+            </li>
+            <li class="bg-brand-50/60 border border-brand-100 p-3.5 rounded-xl">
+              <strong class="text-brand-900">2. Hoe bepaalt men wat goed en kwaad is?</strong><br />
+              <span class="text-slate-700">Kijken we naar de daad op zich, naar de bedoeling (intentie), naar de omstandigheden (context) of naar de gevolgen?</span>
+            </li>
+            <li class="bg-brand-50/60 border border-brand-100 p-3.5 rounded-xl">
+              <strong class="text-brand-900">3. Is goed en kwaad historisch bepaald?</strong><br />
+              <span class="text-slate-700">Verandert onze kijk op goed en kwaad doorheen de geschiedenis? (Bv. vroeger vond men slavernij of lijfstraffen normaal, vandaag zijn ze onaanvaardbaar).</span>
+            </li>
+            <li class="bg-brand-50/60 border border-brand-100 p-3.5 rounded-xl">
+              <strong class="text-brand-900">4. Is goed en kwaad cultureel bepaald?</strong><br />
+              <span class="text-slate-700">Verschillen opvattingen tussen culturen, of bestaan er universele waarden (zoals de Universele Verklaring van de Rechten van de Mens) die voor iedereen gelden?</span>
+            </li>
+            <li class="bg-brand-50/60 border border-brand-100 p-3.5 rounded-xl sm:col-span-2">
+              <strong class="text-brand-900">5. Bestaat dat wel, goed en kwaad?</strong><br />
+              <span class="text-slate-700">Zijn goed en kwaad objectieve werkelijkheden, of is alles louter een mening of gevoel (moreel relativisme)? De casus van de <em>gevonden portefeuille met geld</em> (Casus 1 vs. Casus 2) toont hoe we op een weegschaal afwegen wat we behoren te doen.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 1.3 Waarden, Normen en Waardenschaal -->
+        <div class="space-y-3 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.3</span>
+            Kiezen voor het goede: Waarden, Normen en Waardenschaal
+          </h4>
+          <div class="grid md:grid-cols-3 gap-4">
+            <div class="border-l-4 border-amber-500 bg-amber-50/50 p-4 rounded-r-2xl">
+              <h5 class="font-bold text-slate-900 text-base">Waarden</h5>
+              <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                Fundamentele idealen, overtuigingen of kwaliteiten die mensen waardevol en nastrevenswaardig vinden. Ze zijn <strong>algemeen en abstract</strong>.<br />
+                <em>Voorbeelden:</em> eerlijkheid, rechtvaardigheid, vrijheid, respect, vriendschap, solidariteit, gezondheid.
+              </p>
+            </div>
+            <div class="border-l-4 border-brand-600 bg-brand-50/50 p-4 rounded-r-2xl">
+              <h5 class="font-bold text-slate-900 text-base">Normen</h5>
+              <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                Concrete gedragsregels of voorschriften die voortvloeien uit waarden. Ze vertellen wat je in een specifieke situatie <strong>wel of niet moet doen</strong>.<br />
+                <em>Voorbeeld:</em> Uit de waarde <em>eerlijkheid</em> volgt de norm: "Je brengt een gevonden portefeuille terug naar de eigenaar."
+              </p>
+            </div>
+            <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-4 rounded-r-2xl">
+              <h5 class="font-bold text-slate-900 text-base">Waardenschaal</h5>
+              <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                De persoonlijke of maatschappelijke <strong>rangorde (hiërarchie)</strong> waarin waarden worden geplaatst. Niet elke waarde weegt voor iedereen even zwaar; bij keuzes bepaalt je waardenschaal welke waarde voorrang krijgt.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1.4 De Vier Optieken -->
+        <div class="space-y-3 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.4</span>
+            De vier optieken (invalshoeken om naar situaties te kijken)
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            Mensen kunnen vanuit vier verschillende brillen of <strong>optieken</strong> naar een handeling of probleem kijken:
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase text-amber-800 bg-amber-200/70 px-2.5 py-0.5 rounded-md">1. Economische optiek</span>
+              <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                Kijkt naar <strong>geld, winst, verlies, kosten, baten en efficiëntie</strong>. Centrale vraag: <em>"Wat kost het en wat levert het financieel op?"</em>
+              </p>
+            </div>
+            <div class="bg-sky-50 border border-sky-200 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase text-sky-800 bg-sky-200/70 px-2.5 py-0.5 rounded-md">2. Juridische optiek</span>
+              <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                Kijkt naar <strong>wetten, regels, rechten, plichten en strafbaarheid</strong> (legaal vs. illegaal). Centrale vraag: <em>"Mag dit volgens de wet?"</em>
+              </p>
+            </div>
+            <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase text-rose-800 bg-rose-200/70 px-2.5 py-0.5 rounded-md">3. Esthetische optiek</span>
+              <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                Kijkt naar <strong>schoonheid, vormgeving, kunst, harmonie en smaak</strong> (mooi vs. lelijk). Centrale vraag: <em>"Is dit mooi of aantrekkelijk?"</em>
+              </p>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4">
+              <span class="text-xs font-bold uppercase text-emerald-800 bg-emerald-200/70 px-2.5 py-0.5 rounded-md">4. Ethische optiek</span>
+              <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                Kijkt naar <strong>goed en kwaad, menselijke waardigheid, rechtvaardigheid en zorg voor mens en milieu</strong>. Centrale vraag: <em>"Is dit goed en menswaardig om te doen?"</em>
+              </p>
+            </div>
+          </div>
+          <div class="bg-slate-900 text-slate-100 p-4 rounded-2xl text-sm">
+            <strong>Belangrijk exameninzicht:</strong> Wat <em>juridisch</em> mag (legaal is) of <em>economisch</em> winstgevend is, is daarom nog niet automatisch <em>ethisch</em> goed! (Bv. belastingontwijking via achterpoortjes is vaak legaal, maar ethisch problematisch).
+          </div>
+        </div>
+
+        <!-- 1.5 Waardenconflicten -->
+        <div class="space-y-3 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.5</span>
+            Waardenconflicten &amp; concrete casussen
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            Een <strong>waardenconflict</strong> (of moreel dilemma) ontstaat wanneer twee of meer waarden — of verschillende optieken — met elkaar botsen, zodat je niet beide tegelijk kunt vervullen. De cursus illustreert dit met vier herkenbare casussen:
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm">
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl">
+              <strong class="text-slate-900">1. Ontslag van een werknemer:</strong><br />
+              <span class="text-slate-600">Botsing tussen de <em>economische optiek</em> (kosten besparen, bedrijf rendabel houden) en de <em>ethische optiek</em> (zorg voor de werknemer, bestaanszekerheid van een gezin, menselijke waardigheid).</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl">
+              <strong class="text-slate-900">2. Gevechtsvliegtuigen / Oorlog &amp; Wapens:</strong><br />
+              <span class="text-slate-600">Botsing tussen <em>veiligheid/zelfverdediging of economische wapenexport</em> enerzijds en <em>vrede, mensenlevens en ecologische verwoesting</em> anderzijds.</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl">
+              <strong class="text-slate-900">3. Zorg voor kwetsbaren / mensen in nood:</strong><br />
+              <span class="text-slate-600">Botsing tussen <em>eigenbelang, tijd en budget</em> enerzijds en <em>solidariteit, zorgplicht en naastenliefde</em> anderzijds.</span>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl">
+              <strong class="text-slate-900">4. Robin Hood:</strong><br />
+              <span class="text-slate-600">Klassieke botsing tussen de <em>juridische optiek</em> (stelen van de rijken is diefstal en dus strafbaar) en de <em>ethische optiek</em> (sociale rechtvaardigheid: verhongerende armen helpen tegen onrechtvaardige belastingen).</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1.6 Toepassing: Duurzaam en ethisch ondernemen -->
+        <div class="space-y-4 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-brand-800 text-white text-sm flex items-center justify-center font-bold">1.6</span>
+            Toepassing: Duurzaam en ethisch ondernemen
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            In de moderne bedrijfswereld probeert men de economische optiek te verzoenen met de ethische optiek via drie bekende duurzaamheidsmodellen:
+          </p>
+          <div class="grid md:grid-cols-3 gap-4 text-sm">
+            <div class="bg-teal-50/70 border border-teal-200 p-4 rounded-2xl space-y-2">
+              <h5 class="font-bold text-teal-950 text-base">1. De Donuteconomie (Kate Raworth)</h5>
+              <p class="text-slate-700 leading-relaxed">
+                Stelt de economie voor als een groene ring: de <strong>"veilige en rechtvaardige plaats voor de mens"</strong>:
+              </p>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1">
+                <li><strong>Binnenste ring = Sociaal fundament:</strong> Basisrechten waar niemand onder mag zakken (voedsel &amp; water, gezondheid, onderwijs, werk &amp; loon, veilig wonen, energie, inspraak, sociale gelijkheid M/V/X). Onder deze grens is er een <em>tekort</em>.</li>
+                <li><strong>Buitenste ring = Ecologisch plafond:</strong> Grenzen van de aarde die we niet mogen overschrijden (klimaatverandering, verlies biodiversiteit, water-/lucht-/grondvervuiling, ozonlaag). Boven deze grens <em>nemen we te veel van de planeet</em>.</li>
+              </ul>
+            </div>
+
+            <div class="bg-indigo-50/70 border border-indigo-200 p-4 rounded-2xl space-y-2">
+              <h5 class="font-bold text-indigo-950 text-base">2. Triple Bottom Line (3 P's)</h5>
+              <p class="text-slate-700 leading-relaxed">
+                Een duurzaam bedrijf streeft naar evenwicht tussen drie pijlers:
+              </p>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1">
+                <li><strong>People (mensen):</strong> Eerlijke lonen, veilige arbeidsomstandigheden, respect voor mensenrechten.</li>
+                <li><strong>Planet (aarde):</strong> Zorg voor klimaat, milieu en grondstoffen.</li>
+                <li><strong>Profit (resultaat):</strong> Gezonde economische winst en continuïteit.</li>
+                <li><em>Overlap:</em> People+Planet = <strong>Bearable</strong> (leefbaar); People+Profit = <strong>Equitable</strong> (billijk); Planet+Profit = <strong>Viable</strong> (levensvatbaar); Alles samen = <strong>Sustainability (duurzaamheid)</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="bg-emerald-50/70 border border-emerald-200 p-4 rounded-2xl space-y-2">
+              <h5 class="font-bold text-emerald-950 text-base">3. ESG-criteria</h5>
+              <p class="text-slate-700 leading-relaxed">
+                Maatstaven waarmee de duurzaamheid en ethiek van bedrijven worden beoordeeld:
+              </p>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1">
+                <li><strong>E — Environment (Milieu):</strong> CO₂-uitstoot, energieverbruik, afval en ecologische voetafdruk.</li>
+                <li><strong>S — Social (Sociaal):</strong> Welzijn van werknemers, diversiteit, klanten en maatschappelijke impact.</li>
+                <li><strong>G — Governance (Bestuur):</strong> Eerlijk, transparant en integer bestuur zonder corruptie.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Praktijkvoorbeelden bedrijven -->
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5">
+            <h5 class="font-bold text-slate-900 mb-3">Drie concrete voorbeelden van ethisch ondernemen uit de cursus:</h5>
+            <div class="grid md:grid-cols-3 gap-4 text-sm">
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <p class="font-bold text-brand-800">Schoenen Torfs (#samensterk)</p>
+                <p class="text-slate-600 mt-1">Bewijst dat mens en winst samengaan: 50% minder uitstoot sinds 2009 terwijl de omzet verdubbelde, jaarlijks €200.000 (1,5% van de bedrijfswinst) aan goede doelen, en 11 keer verkozen tot Beste Werkgever.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <p class="font-bold text-brand-800">Triodos Bank</p>
+                <p class="text-slate-600 mt-1">"Verander de wereld met je geld." De eerste duurzame bank in Europa (744.477 klanten, €22,59 mld. vermogen) die spaargeld uitsluitend investeert in ecologische, sociale en culturele projecten.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <p class="font-bold text-brand-800">Tony's Chocolonely</p>
+                <p class="text-slate-600 mt-1">"Je hebt ballen nodig om alle chocolade slaafvrij te maken." Strijdt tegen moderne slavernij en illegale kinderarbeid in de cacaosector door eerlijke prijzen te betalen aan boeren.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- =================================================================== -->
+      <!-- DEEL 2: HET GEWETEN, GEWETENSWERKING, KOHLBERG & SAMARITAAN         -->
+      <!-- =================================================================== -->
+      <article id="deel-2" class="summary-block bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm prose-card space-y-6">
+        <div class="border-b border-slate-200 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-3 py-1 rounded-full">
+            Presentatie 2 • Morele ontwikkeling &amp; keuzes maken
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+            2. Het geweten, gewetenswerking &amp; groeien in het goede (Kohlberg)
+          </h3>
+        </div>
+
+        <!-- 2.1 Het geweten en gewetenswerking -->
+        <div class="space-y-3">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-sm flex items-center justify-center font-bold">2.1</span>
+            Het geweten en de drie vormen van gewetenswerking
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            Het <strong>geweten</strong> (vaak afgebeeld als een innerlijke dialoog tussen een engeltje en een duiveltje op onze schouders) is het innerlijke morele kompas waarmee de mens zijn eigen intenties en daden toetst aan goed en kwaad. Een geweten is niet kant-en-klaar aangeboren, maar groeit door opvoeding, ervaring, kritisch denken en ontmoetingen (<strong>gewetensvorming</strong>). Het geweten werkt op drie manieren:
+          </p>
+          <div class="grid md:grid-cols-3 gap-4 text-sm">
+            <div class="bg-blue-50 border border-blue-200 p-4 rounded-2xl">
+              <span class="font-bold text-blue-900 text-base block mb-1">1. Overwegend geweten (vóór de daad)</span>
+              <p class="text-slate-700 leading-relaxed">
+                Het geweten denkt <strong>vooraf</strong> na bij een keuze: wat staat er op het spel, welke waarden botsen en wat is hier het goede om te doen?
+              </p>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-2xl">
+              <span class="font-bold text-emerald-900 text-base block mb-1">2. Goedkeurend geweten (na een goede daad)</span>
+              <p class="text-slate-700 leading-relaxed">
+                Geeft een gevoel van <strong>innerlijke rust, vrede en voldoening</strong> wanneer je naar eer en geweten gehandeld hebt.
+              </p>
+            </div>
+            <div class="bg-rose-50 border border-rose-200 p-4 rounded-2xl">
+              <span class="font-bold text-rose-900 text-base block mb-1">3. Afkeurend geweten (na een foute daad)</span>
+              <p class="text-slate-700 leading-relaxed">
+                Geeft <strong>schuldgevoel, spijt of wroeging</strong> ("knagend geweten") wanneer je tegen je eigen waarden in bent gegaan. Dit spoort aan tot herstel.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.2 Lawrence Kohlberg -->
+        <div class="space-y-4 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-sm flex items-center justify-center font-bold">2.2</span>
+            Groeien in het goede: De 6 stadia van Lawrence Kohlberg
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            De Amerikaanse psycholoog <strong>Lawrence Kohlberg</strong> onderzocht hoe het moreel redeneren van mensen groeit van kind tot volwassene. Hij onderscheidt <strong>3 hoofdniveaus</strong> en <strong>6 stadia</strong> (telkens 2 per niveau). Let op: volgens Kohlberg telt niet alleen <em>wat</em> je kiest, maar vooral <em>waarom</em> je die keuze maakt!
+          </p>
+
+          <div class="space-y-4">
+            <!-- Niveau 1 -->
+            <div class="border border-purple-200 bg-purple-50/50 rounded-2xl p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h5 class="font-bold text-purple-950 text-base sm:text-lg">Niveau 1: Pre-conventioneel niveau (ca. 3–7 jaar)</h5>
+                <span class="text-xs font-semibold bg-purple-200 text-purple-900 px-3 py-1 rounded-full">Focus: Straf, beloning &amp; eigenbelang</span>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3 text-sm">
+                <div class="bg-white p-3.5 rounded-xl border border-purple-100">
+                  <strong class="text-purple-900">Stadium 1: Straf en gehoorzaamheid (Avoiding Punishment)</strong>
+                  <p class="text-slate-600 mt-1">Iets is "fout" omdat je er straf voor krijgt. Je volgt regels blindelings uit angst voor autoriteit (ouders, leerkracht).</p>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-purple-100">
+                  <strong class="text-purple-900">Stadium 2: Eigenbelang / Ruilhandel (Self-Interest)</strong>
+                  <p class="text-slate-600 mt-1">Iets is "goed" als het mijzelf voordeel oplevert ("voor wat, hoort wat": als ik jou help, help jij mij later ook).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Niveau 2 -->
+            <div class="border border-amber-200 bg-amber-50/50 rounded-2xl p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h5 class="font-bold text-amber-950 text-base sm:text-lg">Niveau 2: Conventioneel niveau (ca. 8–13 jaar &amp; veel volwassenen)</h5>
+                <span class="text-xs font-semibold bg-amber-200 text-amber-900 px-3 py-1 rounded-full">Focus: Externe groepsnormen &amp; de wet</span>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3 text-sm">
+                <div class="bg-white p-3.5 rounded-xl border border-amber-100">
+                  <strong class="text-amber-900">Stadium 3: Goede jongen / braaf meisje-houding (Good Boy Attitude)</strong>
+                  <p class="text-slate-600 mt-1">Iets is "goed" als mijn omgeving (vrienden, familie) mij aardig vindt en goedkeurt. Conformisme en loyaliteit aan de groep staan centraal.</p>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-amber-100">
+                  <strong class="text-amber-900">Stadium 4: Wet en orde (Law and Order Morality)</strong>
+                  <p class="text-slate-600 mt-1">Iets is "goed" als het overeenkomt met de geschreven wetten en plichten van de samenleving. Orde handhaven is een plicht op zich.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Niveau 3 -->
+            <div class="border border-emerald-200 bg-emerald-50/50 rounded-2xl p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h5 class="font-bold text-emerald-950 text-base sm:text-lg">Niveau 3: Post-conventioneel niveau (Volwassenheid)</h5>
+                <span class="text-xs font-semibold bg-emerald-200 text-emerald-900 px-3 py-1 rounded-full">Focus: Persoonlijke ethiek &amp; universele principes</span>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-3 text-sm">
+                <div class="bg-white p-3.5 rounded-xl border border-emerald-100">
+                  <strong class="text-emerald-900">Stadium 5: Sociaal contract (Social Contract)</strong>
+                  <p class="text-slate-600 mt-1">Wetten zijn nuttige afspraken om het algemeen welzijn te beschermen, maar ze zijn niet absoluut. Als een wet mensenrechten schaadt, moet die veranderd worden.</p>
+                </div>
+                <div class="bg-white p-3.5 rounded-xl border border-emerald-100">
+                  <strong class="text-emerald-900">Stadium 6: Universele ethische principes (Principle)</strong>
+                  <p class="text-slate-600 mt-1">Het hoogste stadium: men handelt vanuit diep doorleefde universele principes (menselijke waardigheid, rechtvaardigheid, naastenliefde), desnoods tegen wetten of groepsdruk in (bv. Pater Damiaan, Gandhi, verzetsstrijders).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.3 De Barmhartige Samaritaan -->
+        <div class="bg-warm-50 border border-amber-200 rounded-2xl p-5 space-y-2">
+          <h4 class="text-lg font-bold text-amber-950">
+            2.3 Toepassing: De parabel van de Barmhartige Samaritaan (Lucas 10, 25-37)
+          </h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Een reiziger wordt op weg van Jeruzalem naar Jericho beroofd en halfdood achtergelaten. Een <strong>priester</strong> en een <strong>Leviet</strong> lopen voorbij aan de overkant van de weg (zij laten religieuze reinheidsvoorschriften, tijdgebrek of eigen veiligheid voorgaan — conventioneel/pre-conventioneel niveau). Een <strong>Samaritaan</strong> — behorend tot een volk dat door de Joden werd geminacht — krijgt medelijden, verzorgt zijn wonden met olie en wijn, zet hem op zijn rijdier en betaalt de herbergier voor zijn verdere verzorging.
+          </p>
+          <p class="text-sm text-amber-950 font-medium">
+            <strong>Ethische kern:</strong> De Samaritaan handelt vanuit <strong>Stadium 6 (universele naastenliefde)</strong>. Hij doorbreekt vooroordelen en eigenbelang. Jezus verschuift de vraag <em>"Wie is mijn naaste?"</em> naar <em>"Voor wie kan ik een naaste worden?"</em>
+          </p>
+        </div>
+      </article>
+
+      <!-- =================================================================== -->
+      <!-- DEEL 3: PATER DAMIAAN (JOZEF DE VEUSTER)                            -->
+      <!-- =================================================================== -->
+      <article id="deel-3" class="summary-block bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm prose-card space-y-6">
+        <div class="border-b border-slate-200 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+            Presentatie 3 • Radicaal kiezen voor het goede
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+            3. Jozef "Damiaan" De Veuster (1840–1889): De Grootste Belg
+          </h3>
+        </div>
+
+        <p class="text-slate-700 leading-relaxed">
+          Pater Damiaan is hét concrete voorbeeld van iemand die op het <strong>post-conventionele niveau (Kohlberg stadium 6)</strong> leeft vanuit een <strong>spiritualiteit van radicale zelfgave</strong>, en zo uitgestoten mensen hun menselijke waardigheid teruggeeft.
+        </p>
+
+        <!-- Chronologische tijdlijn -->
+        <div class="grid md:grid-cols-2 gap-4 text-sm">
+          <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl space-y-1.5">
+            <span class="text-xs font-bold text-brand-700 uppercase">1840 – 1863 • Jeugd &amp; Roeping</span>
+            <h4 class="font-bold text-slate-900 text-base">Van Tremelo naar Leuven en Parijs</h4>
+            <p class="text-slate-700 leading-relaxed">
+              Geboren als <strong>Jozef De Veuster op 3 januari 1840</strong> in een eenvoudig, diepgelovig landbouwersgezin in <strong>Tremelo-Ninde</strong> (Vlaams-Brabant). Net als zijn zus Pauline (zuster) en broer Auguste (Pater Pamphile) treedt hij in bij de <strong>Congregatie van de Heilige Harten van Jezus en Maria</strong> (de <em>Picpussen</em>, genoemd naar hun moederhuis in de <em>Rue de Picpus</em> in Parijs). Hij kiest de kloosternaam <strong>Damiaan</strong> (naar de heilige artsen <em>Cosmas &amp; Damianus</em>). Wanneer zijn broer Pamphile ziek wordt (tyfus), neemt Damiaan diens plaats in als missionaris naar Hawaï.
+            </p>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 p-4 rounded-2xl space-y-1.5">
+            <span class="text-xs font-bold text-brand-700 uppercase">1863 – 1873 • Missionaris op Hawaï</span>
+            <h4 class="font-bold text-slate-900 text-base">Zeereis, priesterwijding en eerste missie</h4>
+            <p class="text-slate-700 leading-relaxed">
+              Op <strong>29 oktober 1863</strong> vertrekt hij per zeilschip (om Kaap Hoorn) en komt op <strong>19 maart 1864</strong> aan in Honolulu (Hawaï). Op <strong>21 mei 1864</strong> wordt hij tot priester gewijd. Hij werkt 9 jaar op het grote eiland Hawaï (Puna en Kohala) als een geliefde, hardwerkende dorpspastoor.
+            </p>
+          </div>
+
+          <div class="bg-amber-50/70 border border-amber-200 p-4 rounded-2xl space-y-1.5">
+            <span class="text-xs font-bold text-amber-800 uppercase">1873 – 1889 • De melaatsen van Molokai</span>
+            <h4 class="font-bold text-slate-900 text-base">Kalaupapa / Kalawao: Van hel naar gemeenschap</h4>
+            <p class="text-slate-700 leading-relaxed">
+              Door de uitbraak van <strong>lepra (melaatsheid)</strong> verbant de regering alle besmette mensen voorgoed naar het afgesloten schiereiland <strong>Kalaupapa / Kalawao op Molokai</strong> (omringd door een woeste zee en steile rotswanden van 500m hoog). In <strong>mei 1873</strong> gaat Damiaan vrijwillig naar Molokai en besluit definitief te blijven. Hij bouwt huizen, waterleidingen, ziekenzalen, weeshuizen en kerken, verzorgt eigenhandig etterende wonden, richt een <strong>muziekfanfare</strong> op en geeft verstoten mensen hun waardigheid terug.
+            </p>
+          </div>
+
+          <div class="bg-rose-50/70 border border-rose-200 p-4 rounded-2xl space-y-1.5">
+            <span class="text-xs font-bold text-rose-800 uppercase">1878 / 1885 – 1889 • "Wij melaatsen" &amp; Overlijden</span>
+            <h4 class="font-bold text-slate-900 text-base">Volledige solidariteit tot in de dood</h4>
+            <p class="text-slate-700 leading-relaxed">
+              Vanaf 1878 begint hij zijn preken met <strong>"Wij melaatsen"</strong> in plaats van "Mijn broeders": hij wordt één met hen. Rond 1884–1885 ontdekt hij dat hij zelf lepra heeft opgelopen (wanneer hij kokend water over zijn linkervoet giet zonder pijn te voelen). Hij blijft doorwerken tot hij uitgeput sterft op <strong>15 april 1889</strong> (49 jaar oud) en wordt begraven in Kalawao.
+            </p>
+          </div>
+        </div>
+
+        <!-- Erkenning en Damiaan vandaag -->
+        <div class="bg-emerald-50/60 border border-emerald-200 rounded-2xl p-5 space-y-2 text-sm">
+          <h4 class="font-bold text-emerald-950 text-base">Nalatenschap, Heiligverklaring &amp; Damiaanactie vandaag</h4>
+          <ul class="list-disc pl-5 text-slate-700 space-y-1.5 leading-relaxed">
+            <li><strong>1936 — Terugkeer naar België:</strong> Zijn stoffelijk overschot wordt met het opleidingsschip <em>Mercator</em> overgebracht naar België en rust sindsdien in de Damiaancrypte in <strong>Leuven</strong>.</li>
+            <li><strong>1995/1996 — Zaligverklaring:</strong> Paus Johannes Paulus II verklaart Damiaan zalig in Brussel (in aanwezigheid van o.a. Moeder Teresa).</li>
+            <li><strong>2005 — De Grootste Belg:</strong> Damiaan wordt verkozen tot "De Grootste Belg" aller tijden.</li>
+            <li><strong>11 oktober 2009 — Heiligverklaring:</strong> Paus Benedictus XVI verklaart Pater Damiaan heilig in Rome (na de onverklaarbare genezing van Audrey Toguchi).</li>
+            <li><strong>Damiaanactie vandaag:</strong> Zet zijn werk voort door wereldwijd <strong>lepra en tuberculose (tbc)</strong> te bestrijden vanuit drie kernwaarden: <strong>Respect, Volharding en Samenwerking</strong> (o.a. met ambassadeur Eddy Merckx). Dankzij medische zorg daalde het aantal geregistreerde leprapatiënten wereldwijd van 763.262 in 2001 naar 254.525 in 2007.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- =================================================================== -->
+      <!-- DEEL 4: VERLOS ONS VAN HET KWADE (BENADERINGEN & MECHANISMEN)       -->
+      <!-- =================================================================== -->
+      <article id="deel-4" class="summary-block bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm prose-card space-y-6">
+        <div class="border-b border-slate-200 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 px-3 py-1 rounded-full">
+            Presentatie 4 • Psychologie &amp; sociologie van het kwaad
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+            4. Over het kwade in de mens: Benaderingen &amp; Mechanismen
+          </h3>
+        </div>
+
+        <p class="text-slate-700 leading-relaxed">
+          Confronterende gebeurtenissen — zoals oorlogsmisdaden in <strong>Boetsja</strong> (Oekraïne), gruwelijke zaken voor het assisenhof of dakloze migrantenfamilies met kinderen op straat in Brussel — roepen de vraag op: <em>hoe komen gewone mensen tot kwaad en onverschilligheid?</em> In de ethiek onderscheiden we <strong>drie benaderingen van het kwade</strong> en <strong>drie mechanismen van kwaad gedrag</strong>.
+        </p>
+
+        <!-- 4.1 De drie benaderingen van het kwade -->
+        <div class="space-y-4">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-rose-700 text-white text-sm flex items-center justify-center font-bold">4.1</span>
+            Drie benaderingen om het kwade te verklaren
+          </h4>
+
+          <div class="grid lg:grid-cols-3 gap-5 text-sm">
+            <!-- 1. Individualisering -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-2.5">
+              <span class="inline-block text-xs font-bold uppercase text-slate-800 bg-slate-200 px-2.5 py-1 rounded-md">1. Individualisering</span>
+              <h5 class="font-bold text-slate-900 text-base">De schuld ligt bij het individu</h5>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1.5 leading-relaxed">
+                <li><strong>Individuele verantwoordelijkheid:</strong> De dader maakte zelf een vrije keuze en draagt de volledige persoonlijke schuld ("hij is gewoon slecht").</li>
+                <li><strong>Diabolisering van de dader:</strong> De dader wordt voorgesteld als een uniek monster, duivel of onmens. Dat geeft omstaanders het veilige idee: <em>"Wij zijn goed, hij is een beest."</em></li>
+                <li><strong>Gevaarlijke gevolgen:</strong> Kan leiden tot <strong>stereotypering</strong> (een hele groep veroordelen op basis van één dader) en <strong>propaganda</strong> (zoals de nazistische haatfilm <em>Der ewige Jude</em>).</li>
+              </ul>
+            </div>
+
+            <!-- 2. Contextualisering -->
+            <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-2.5">
+              <span class="inline-block text-xs font-bold uppercase text-amber-900 bg-amber-200 px-2.5 py-1 rounded-md">2. Contextualisering</span>
+              <h5 class="font-bold text-slate-900 text-base">De invloed van situatie, groep &amp; autoriteit</h5>
+              <p class="text-slate-700 leading-relaxed">
+                Gewone mensen kunnen in extreme omstandigheden of onder groepsdruk tot gruweldaden overgaan. Drie sleutelvoorbeelden uit de les:
+              </p>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1.5 leading-relaxed">
+                <li><strong>Otto von Wächter:</strong> Van zorgzame huisvader en advocaat in Wenen tot meedogenloze SS-generaal in het naziregime (<em>banaliteit van het kwaad</em>).</li>
+                <li><strong>Milgram-experiment (1961):</strong> Maar liefst <strong>65%</strong> van de gewone proefpersonen diende op bevel van een autoriteitsfiguur (wetenschapper in witte jas) een dodelijke schok van 450V toe aan een "leerling".</li>
+                <li><strong>Film <em>Die Welle</em> (2008):</strong> Een klasproject rond autocratie ontspoort binnen enkele dagen door groepsuniformen, rituelen en groepsdruk in geweld en uitsluiting.</li>
+              </ul>
+            </div>
+
+            <!-- 3. Ethisering -->
+            <div class="bg-rose-50/70 border border-rose-200 rounded-2xl p-5 space-y-2.5">
+              <span class="inline-block text-xs font-bold uppercase text-rose-900 bg-rose-200 px-2.5 py-1 rounded-md">3. Ethisering</span>
+              <h5 class="font-bold text-slate-900 text-base">Kwaad voorstellen als "goed" of "nodig"</h5>
+              <ul class="list-disc pl-4 text-slate-700 space-y-1.5 leading-relaxed">
+                <li><strong>Zelfrechtvaardiging:</strong> Daders praten hun eigen kwaad goed door het voor te stellen als een nobele plicht, zelfverdediging of gehoorzaamheid aan een hoger doel ("Befehl ist Befehl").</li>
+                <li><strong>Diabolisering van het slachtoffer:</strong> Het slachtoffer wordt afgeschilderd als de eigenlijke schuldige, als een gevaar of als ongedierte (bv. de antisemitische leuze <em>"Een Jood en een luis is de pest in uw huis"</em>). Daardoor verdwijnt het schuldgevoel bij de dader.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4.2 De drie mechanismen van kwaad gedrag -->
+        <div class="space-y-4 pt-2">
+          <h4 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-lg bg-rose-700 text-white text-sm flex items-center justify-center font-bold">4.2</span>
+            Drie mechanismen van kwaad gedrag (geïllustreerd via <em>Die Welle</em>)
+          </h4>
+          <p class="text-slate-700 leading-relaxed">
+            Hoe sluipt het kwade concreet binnen in een groep of organisatie? Via drie psychologische mechanismen:
+          </p>
+          <div class="grid md:grid-cols-3 gap-4 text-sm">
+            <div class="bg-slate-900 text-slate-100 rounded-2xl p-5 space-y-2">
+              <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Mechanisme 1</span>
+              <h5 class="font-bold text-white text-lg">Fragmentatie</h5>
+              <p class="text-slate-300 leading-relaxed">
+                Een grote, schadelijke daad wordt opgesplitst in kleine, schijnbaar onschuldige deeltaken (radertjes in een machine). Doordat iedereen slechts een klein stukje uitvoert (bv. enkel een treintabel opstellen, een logo ontwerpen of een klein grapje maken), voelt niemand zich verantwoordelijk voor het eindresultaat.
+              </p>
+            </div>
+
+            <div class="bg-slate-900 text-slate-100 rounded-2xl p-5 space-y-2">
+              <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Mechanisme 2</span>
+              <h5 class="font-bold text-white text-lg">Depersonalisering</h5>
+              <p class="text-slate-300 leading-relaxed">
+                Het wegnemen van de individuele persoonlijkheid en menselijke waardigheid. <strong>Bij het slachtoffer (ontmenselijking):</strong> iemand herleiden tot een kampnummer (bv. <code>1126692</code>), een etiket ("melaatse", "vluchteling") of een vijand. <strong>Bij de dader (de-individuatie):</strong> door uniformen (witte hemden in <em>Die Welle</em>) of anonimiteit verdwijnt de persoonlijke remming en gaat men op in de massa.
+              </p>
+            </div>
+
+            <div class="bg-slate-900 text-slate-100 rounded-2xl p-5 space-y-2">
+              <span class="text-amber-400 font-bold text-xs uppercase tracking-wider">Mechanisme 3</span>
+              <h5 class="font-bold text-white text-lg">Machtswellust</h5>
+              <p class="text-slate-300 leading-relaxed">
+                De verslavende kick en roes om macht, controle en superioriteit over anderen te voelen. Zodra mensen merken dat ze anderen kunnen intimideren of buitensluiten, ontstaat een drang naar steeds meer macht, waardoor het kwaad zichzelf versterkt en escaleert.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTIE 2: ENORME TOETS MET 45 GEAVANCEERDE & GEAVARIEERDE VRAGEN       -->
+    <!-- ===================================================================== -->
+    <section id="section-quiz" class="hidden space-y-6">
+      <!-- Header & Filters van de Toets -->
+      <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full">
+              Volledige Oefentoets • 45 Vragen
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+              Test je kennis over Goed &amp; Kwaad
+            </h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Oefen met <strong>18 meerkeuzevragen</strong>, <strong>10 juist/onjuist-vragen</strong>, <strong>9 begrippen/invulvragen</strong> en <strong>8 open casusvragen</strong> (inclusief directe AI-beoordeling!).
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button onclick="resetQuiz()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold transition cursor-pointer">
+              Toets opnieuw starten
+            </button>
+            <button onclick="showFinalReport()" class="px-4 py-2.5 rounded-xl bg-brand-800 hover:bg-brand-900 text-white text-sm font-semibold transition cursor-pointer">
+              Toon Eindrapport &amp; Score
+            </button>
+          </div>
+        </div>
+
+        <!-- Voortgangsbalk -->
+        <div class="space-y-1.5">
+          <div class="flex justify-between text-xs font-semibold text-slate-600">
+            <span id="quiz-progress-text">Beantwoord: 0 van 45 vragen</span>
+            <span id="quiz-percentage-text">Score: 0%</span>
+          </div>
+          <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
+            <div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-brand-700 to-amber-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Vraagtype filterknoppen -->
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button onclick="filterQuestions('all')" id="filter-all" class="filter-btn bg-slate-900 text-white px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer">
+            Alle vragen (45)
+          </button>
+          <button onclick="filterQuestions('mc')" id="filter-mc" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer">
+            Meerkeuzevragen (18)
+          </button>
+          <button onclick="filterQuestions('tf')" id="filter-tf" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer">
+            Juist / Onjuist (10)
+          </button>
+          <button onclick="filterQuestions('fill')" id="filter-fill" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer">
+            Invul- &amp; Begripsvragen (9)
+          </button>
+          <button onclick="filterQuestions('open')" id="filter-open" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer">
+            Open Vragen &amp; Casussen (8)
+          </button>
+        </div>
+      </div>
+
+      <!-- Eindrapport Container (verborgen tot opgevraagd) -->
+      <div id="final-report-box" class="hidden bg-gradient-to-br from-slate-900 to-brand-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Resultatenoverzicht</span>
+            <h3 class="font-serif text-2xl font-bold mt-1">Jouw Toetsresultaat</h3>
+          </div>
+          <button onclick="document.getElementById('final-report-box').classList.add('hidden')" class="text-slate-300 hover:text-white text-sm underline cursor-pointer">
+            Sluiten
+          </button>
+        </div>
+        <div id="final-report-content" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm"></div>
+        <p id="final-report-advice" class="text-slate-200 text-sm leading-relaxed pt-2 border-t border-white/15"></p>
+      </div>
+
+      <!-- Lijst met alle 45 vragen -->
+      <div id="questions-container" class="space-y-5"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTIE 3: GRATIS AI STUDIECOACH (ZONDER API-SLEUTEL)                  -->
+    <!-- ===================================================================== -->
+    <section id="section-ai" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col h-[75vh] min-h-[540px] max-h-[820px]">
+        <!-- AI Header -->
+        <div class="bg-gradient-to-r from-brand-900 to-slate-900 text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">100% Gratis • Geen API-sleutel nodig • Werkt direct</span>
+            </div>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold mt-1">
+              AI Studiecoach — Godsdienst 5de jaar
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300">
+              Stel elke vraag over de cursus, vraag om extra voorbeelden, laat een begrip vergelijken of vraag een oefenvraag.
+            </p>
+          </div>
+          <button onclick="clearChat()" class="self-start sm:self-center px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition cursor-pointer">
+            Gesprek wissen
+          </button>
+        </div>
+
+        <!-- Snelle startvragen -->
+        <div class="bg-slate-50 border-b border-slate-200 px-4 py-3 flex items-center gap-2 overflow-x-auto">
+          <span class="text-xs font-semibold text-slate-500 whitespace-nowrap">Snel vragen:</span>
+          <button onclick="askQuickPrompt('Leg de 6 stadia van Lawrence Kohlberg uit met een duidelijk voorbeeld per niveau.')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            Kohlberg 6 stadia
+          </button>
+          <button onclick="askQuickPrompt('Wat is het verschil tussen depersonalisering en fragmentatie?')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            Depersonalisering vs. Fragmentatie
+          </button>
+          <button onclick="askQuickPrompt('Leg de 4 optieken uit aan de hand van de casus van Robin Hood.')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            4 Optieken &amp; Robin Hood
+          </button>
+          <button onclick="askQuickPrompt('Waarom is Pater Damiaan een voorbeeld van post-conventionele moraal?')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            Pater Damiaan &amp; ethiek
+          </button>
+          <button onclick="askQuickPrompt('Leg het Milgram-experiment en Die Welle uit als voorbeeld van contextualisering.')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            Milgram &amp; Die Welle
+          </button>
+          <button onclick="askQuickPrompt('Leg de Donuteconomie en de 3 Ps (People, Planet, Profit) helder uit.')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-600 text-xs font-medium text-slate-700 whitespace-nowrap cursor-pointer">
+            Donuteconomie &amp; 3 P's
+          </button>
+        </div>
+
+        <!-- Chatberichten venster -->
+        <div id="chat-messages" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 bg-slate-50/40">
+          <!-- Welkomstbericht -->
+          <div class="flex items-start gap-3 max-w-3xl">
+            <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center font-bold text-sm shrink-0">
+              AI
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-4 shadow-sm text-sm text-slate-800 space-y-2 leading-relaxed">
+              <p>
+                Dag! Ik ben je gratis AI-studiecoach voor het thema <strong>"Het is schoon een goed mens te zijn"</strong>. Je hebt geen API-sleutel of account nodig; ik ken de volledige leerstof uit de vier lessen.
+              </p>
+              <p class="text-slate-600">
+                Je kunt mij bijvoorbeeld vragen:
+              </p>
+              <ul class="list-disc pl-5 text-slate-600 space-y-1">
+                <li><em>"Wat is het verschil tussen waarden, normen en een waardenschaal?"</em></li>
+                <li><em>"Leg de drie vormen van gewetenswerking uit."</em></li>
+                <li><em>"Wat zijn individualisering, contextualisering en ethisering?"</em></li>
+                <li><em>"Geef mij een moeilijke examen-casus om op te oefenen."</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat invoerveld -->
+        <form onsubmit="handleChatSubmit(event)" class="p-4 bg-white border-t border-slate-200 flex gap-2">
+          <input
+            type="text"
+            id="chat-input"
+            placeholder="Typ hier je vraag over de leerstof..."
+            class="flex-1 px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-700"
+            required
+          />
+          <button
+            type="submit"
+            id="chat-submit-btn"
+            class="px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-900 text-white text-sm font-semibold transition cursor-pointer shrink-0"
+          >
+            Verstuur
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 py-5 px-4 text-center text-xs text-slate-500">
+    Godsdienst 5de jaar • Samenvatting, Oefentoets (45 vragen) &amp; Gratis AI Studiecoach • Klaar voor Vercel
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- JAVASCRIPT: DATA VOOR 45 VRAGEN + HYBRIDE GRATIS AI ENGINE (KEYLESS)    -->
+  <!-- ======================================================================= -->
+  <script>
+    // =========================================================================
+    // 1. TABBLAD NAVIGATIE & ZOEKFUNCTIE IN DE SAMENVATTING
+    // =========================================================================
+    function switchTab(tabName) {
+      const sections = ['summary', 'quiz', 'ai'];
+      sections.forEach(sec => {
+        const el = document.getElementById(`section-${sec}`);
+        const btn = document.getElementById(`nav-${sec}`);
+        if (sec === tabName) {
+          el.classList.remove('hidden');
+          btn.classList.remove('tab-inactive');
+          btn.classList.add('tab-active');
+        } else {
+          el.classList.add('hidden');
+          btn.classList.remove('tab-active');
+          btn.classList.add('tab-inactive');
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterSummary() {
+      const query = document.getElementById('summary-search').value.toLowerCase().trim();
+      const blocks = document.querySelectorAll('.summary-block');
+      let visibleCount = 0;
+
+      blocks.forEach(block => {
+        const text = block.innerText.toLowerCase();
+        if (!query || text.includes(query)) {
+          block.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          block.classList.add('hidden');
+        }
+      });
+
+      const noRes = document.getElementById('no-search-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // 2. VOLLEDIGE VRAGENBANK (45 VRAGEN OVER ALLE 4 PRESENTATIES)
+    // =========================================================================
+    const QUESTIONS = [
+      // --- DEEL A: MEERKEUZEVRAGEN (18 VRAGEN) ---
+      {
+        id: 1,
+        type: 'mc',
+        topic: 'Deel 1: Waarden & Normen',
+        question: 'Wat is het juiste verschil tussen een waarde en een norm?',
+        options: [
+          'Een waarde is een concrete gedragsregel, terwijl een norm een abstract ideaal is.',
+          'Een waarde is een abstract ideaal dat we nastrevenswaardig vinden; een norm is een concrete gedragsregel die daaruit voortvloeit.',
+          'Waarden gelden enkel in de wetgeving, terwijl normen enkel in religies bestaan.',
+          'Er is geen verschil: waarden en normen zijn exact hetzelfde.'
+        ],
+        correct: 1,
+        explanation: 'Waarden zijn algemene, abstracte idealen (bv. eerlijkheid, respect). Normen zijn concrete gedragsregels die daaruit voortkomen (bv. "je mag niet stelen").'
+      },
+      {
+        id: 2,
+        type: 'mc',
+        topic: 'Deel 1: Optieken',
+        question: 'Een kledingbedrijf verplaatst zijn fabriek naar een lageloonland waar kinderen werken, omdat de productiekosten daar 70% lager liggen. Vanuit welke optiek wordt deze beslissing genomen?',
+        options: [
+          'De esthetische optiek',
+          'De juridische optiek',
+          'De economische optiek',
+          'De ethische optiek'
+        ],
+        correct: 2,
+        explanation: 'De economische optiek kijkt uitsluitend naar winst, kostenbesparing en financieel rendement. Vanuit de ethische optiek is kinderarbeid uiteraard onaanvaardbaar.'
+      },
+      {
+        id: 3,
+        type: 'mc',
+        topic: 'Deel 1: Optieken & Waardenconflicten',
+        question: 'In de casus van Robin Hood botst het stelen van de rijken met het helpen van hongerende armen. Welke twee optieken staan hier recht tegenover elkaar?',
+        options: [
+          'De esthetische optiek en de economische optiek',
+          'De juridische optiek (stelen is strafbaar volgens de wet) en de ethische optiek (sociale rechtvaardigheid)',
+          'De juridische optiek en de esthetische optiek',
+          'De economische optiek en de medische optiek'
+        ],
+        correct: 1,
+        explanation: 'Volgens de juridische optiek pleegt Robin Hood diefstal (illegaal), maar vanuit de ethische optiek strijdt hij voor rechtvaardigheid voor de verdrukte armen.'
+      },
+      {
+        id: 4,
+        type: 'mc',
+        topic: 'Deel 1: Duurzaam ondernemen',
+        question: 'Wat vormt in de Donuteconomie van Kate Raworth de "veilige en rechtvaardige plaats voor de mens"?',
+        options: [
+          'Het gebied onder het sociaal fundament waar weinig consumptie is.',
+          'Het gebied boven het ecologisch plafond waar maximale winst wordt gemaakt.',
+          'De groene ring tussen het sociaal fundament (binnenring) en het ecologisch plafond (buitenring).',
+          'Enkel het financiële gedeelte zonder milieuregels.'
+        ],
+        correct: 2,
+        explanation: 'In de Donuteconomie moet iedereen boven het sociaal fundament leven (geen tekort aan basisbehoeften), maar onder het ecologisch plafond blijven (de aarde niet uitputten).'
+      },
+      {
+        id: 5,
+        type: 'mc',
+        topic: 'Deel 1: Duurzaam ondernemen',
+        question: 'Waarvoor staat de afkorting ESG bij ethisch ondernemen?',
+        options: [
+          'Economie, Solidariteit en Gelijkheid',
+          'Environment, Social en Governance',
+          'Ethiek, Samenleving en Geld',
+          'Ecologie, Strategie en Groei'
+        ],
+        correct: 1,
+        explanation: 'ESG staat voor Environment (milieu), Social (sociaal beleid) en Governance (integer en transparant bestuur).'
+      },
+      {
+        id: 6,
+        type: 'mc',
+        topic: 'Deel 1: Ethisch ondernemen',
+        question: 'Welk bedrijf uit de cursus voert de slogan "Je hebt ballen nodig om alle chocolade slaafvrij te maken"?',
+        options: [
+          'Schoenen Torfs',
+          'Triodos Bank',
+          'Tony’s Chocolonely',
+          'Fairtrade Belgium'
+        ],
+        correct: 2,
+        explanation: 'Tony’s Chocolonely strijdt voor 100% slaafvrije chocolade en eerlijke prijzen voor cacaoboeren.'
+      },
+      {
+        id: 7,
+        type: 'mc',
+        topic: 'Deel 2: Gewetenswerking',
+        question: 'Je twijfelt voor een examen of je een spiekbriefje zult gebruiken en weegt de voor- en nadelen af. Welke vorm van gewetenswerking is hier actief?',
+        options: [
+          'Het goedkeurend geweten',
+          'Het afkeurend geweten',
+          'Het overwegend geweten',
+          'Het uitgeschakeld geweten'
+        ],
+        correct: 2,
+        explanation: 'Het overwegend geweten werkt vóór de daad: het wikt en weegt welke keuze goed of fout is.'
+      },
+      {
+        id: 8,
+        type: 'mc',
+        topic: 'Deel 2: Kohlberg',
+        question: 'Een leerling ruimt zijn kamer op enkel en alleen omdat hij anders geen zakgeld krijgt en straf vreest. In welk niveau en stadium van Kohlberg redeneert hij?',
+        options: [
+          'Pre-conventioneel niveau — Stadium 1 (Straf en gehoorzaamheid)',
+          'Conventioneel niveau — Stadium 4 (Wet en orde)',
+          'Post-conventioneel niveau — Stadium 5 (Sociaal contract)',
+          'Post-conventioneel niveau — Stadium 6 (Universele principes)'
+        ],
+        correct: 0,
+        explanation: 'Handelen om straf te vermijden hoort bij het pre-conventionele niveau (Stadium 1: Avoiding Punishment).'
+      },
+      {
+        id: 9,
+        type: 'mc',
+        topic: 'Deel 2: Kohlberg',
+        question: 'Iemand weigert door het rode licht te rijden met de redenering: "Als iedereen de verkeersregels aan zijn laars lapt, wordt het chaos in de samenleving." Welk stadium van Kohlberg is dit?',
+        options: [
+          'Stadium 2: Eigenbelang',
+          'Stadium 3: Goede jongen / braaf meisje-houding',
+          'Stadium 4: Wet en orde (Law and Order Morality)',
+          'Stadium 6: Universele ethische principes'
+        ],
+        correct: 2,
+        explanation: 'In Stadium 4 (Conventioneel niveau) staat het handhaven van wetten, regels en maatschappelijke orde centraal.'
+      },
+      {
+        id: 10,
+        type: 'mc',
+        topic: 'Deel 2: Kohlberg & Samaritaan',
+        question: 'Waarom plaatst de cursus de Barmhartige Samaritaan en Pater Damiaan in Stadium 6 van Kohlberg?',
+        options: [
+          'Omdat zij bang waren voor straf van de overheid.',
+          'Omdat zij deden wat hun vriendengroep van hen verwachtte.',
+          'Omdat zij handelden vanuit universele menselijke waardigheid en naastenliefde, voorbij sociale vooroordelen en eigenbelang.',
+          'Omdat zij daar financieel rijk van werden.'
+        ],
+        correct: 2,
+        explanation: 'Stadium 6 (Post-conventioneel niveau) kenmerkt zich door handelen vanuit universele ethische principes zoals naastenliefde en gelijkwaardigheid.'
+      },
+      {
+        id: 11,
+        type: 'mc',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Waarom koos Jozef De Veuster de kloosternaam "Damiaan"?',
+        options: [
+          'Naar de heilige Damianus, een vroegchristelijke arts en beschermer van zieken.',
+          'Naar de kapitein van het schip waarmee hij naar Hawaï voer.',
+          'Omdat dat de naam was van zijn vader in Tremelo.',
+          'Naar een koning van Hawaï.'
+        ],
+        correct: 0,
+        explanation: 'Jozef koos de naam Damiaan naar de heilige broers Cosmas en Damianus, twee artsen die zieken kosteloos verzorgden.'
+      },
+      {
+        id: 12,
+        type: 'mc',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Welke beroemde uitspraak deed Pater Damiaan vanaf 1878 tijdens zijn diensten op Molokai om zijn radicale verbondenheid te tonen?',
+        options: [
+          '"Ik ben hier om jullie wetten op te leggen."',
+          '"Wij melaatsen" (in plaats van "Mijn broeders").',
+          '"Ik vertrek volgend jaar terug naar Leuven."',
+          '"Alleen de sterken zullen overleven."'
+        ],
+        correct: 1,
+        explanation: 'Door "Wij melaatsen" te zeggen, identificeerde Damiaan zich volledig met de verstoten bewoners van Molokai.'
+      },
+      {
+        id: 13,
+        type: 'mc',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Hoe ontdekte Pater Damiaan rond 1884–1885 dat hij zelf besmet was met lepra?',
+        options: [
+          'Door een bloedtest in een ziekenhuis in Brussel.',
+          'Hij goot tijdens een voetbad kokend heet water over zijn linkervoet zonder enige pijn te voelen.',
+          'Hij kreeg plots hoge koorts tijdens zijn zeereis naar Hawaï.',
+          'Een dokter op de Mercator stelde het vast.'
+        ],
+        correct: 1,
+        explanation: 'Gevoelloosheid in de zenuwen (waardoor hij kokend water op zijn linkervoet niet voelde) was het onmiskenbare symptoom van lepra.'
+      },
+      {
+        id: 14,
+        type: 'mc',
+        topic: 'Deel 3: Damiaanactie',
+        question: 'Welke drie kernwaarden staan centraal in de werking van de Damiaanactie vandaag?',
+        options: [
+          'Winst, Efficiëntie en Groei',
+          'Respect, Volharding en Samenwerking',
+          'Gehoorzaamheid, Discipline en Actie',
+          'Vrijheid, Gelijkheid en Broederschap'
+        ],
+        correct: 1,
+        explanation: 'De presentatie toont de drie kernwaarden van Damiaanactie: Respect, Volharding en Samenwerking (in de strijd tegen lepra en tbc).'
+      },
+      {
+        id: 15,
+        type: 'mc',
+        topic: 'Deel 4: Benaderingen van het kwade',
+        question: 'Welke benadering van het kwade stelt een dader voor als een uniek "monster" of "duivel", zodat omstaanders kunnen denken dat zij zelf nooit tot zoiets in staat zouden zijn?',
+        options: [
+          'Contextualisering',
+          'Individualisering (met diabolisering van de dader)',
+          'Fragmentatie',
+          'Ethische optiek'
+        ],
+        correct: 1,
+        explanation: 'Bij individualisering legt men alle schuld bij het individu en diaboliseert men de dader als een onmenselijk monster.'
+      },
+      {
+        id: 16,
+        type: 'mc',
+        topic: 'Deel 4: Contextualisering',
+        question: 'Wat was de schokkende uitkomst van het beroemde Milgram-experiment (1961)?',
+        options: [
+          'Niemand wilde elektrische schokken geven aan een onschuldige leerling.',
+          'Slechts 5% ging door tot het einde.',
+          'Maar liefst 65% van de gewone proefpersonen ging op bevel van de onderzoeker door tot de maximale, dodelijke schok van 450 volt.',
+          'Enkel mensen met een crimineel verleden gaven schokken.'
+        ],
+        correct: 2,
+        explanation: '65% van de proefpersonen gehoorzaamde de autoriteitsfiguur (wetenschapper in witte jas) tot het uiterste niveau van 450 volt.'
+      },
+      {
+        id: 17,
+        type: 'mc',
+        topic: 'Deel 4: Ethisering',
+        question: 'Wat betekent "diabolisering van het slachtoffer" binnen de benadering van ethisering?',
+        options: [
+          'De dader vraagt vergiffenis aan het slachtoffer.',
+          'Het slachtoffer wordt voorgesteld als een bedreiging, schuldige of ongedierte, zodat de dader zijn eigen geweld kan goedpraten.',
+          'Het slachtoffer krijgt een schadevergoeding van de rechtbank.',
+          'De dader geeft toe dat hij zelf fout zat.'
+        ],
+        correct: 1,
+        explanation: 'Bij ethisering rechtvaardigt de dader het kwaad door het slachtoffer te ontmenselijken en als het "kwaad" voor te stellen (bv. antisemitische propaganda).'
+      },
+      {
+        id: 18,
+        type: 'mc',
+        topic: 'Deel 4: Mechanismen van kwaad gedrag',
+        question: 'In concentratiekampen kregen gevangenen een nummer getatoeëerd (zoals 1126692) in plaats van hun naam, en in de film "Die Welle" droeg iedereen hetzelfde witte hemd. Welk mechanisme van kwaad gedrag zien we hier?',
+        options: [
+          'Depersonalisering',
+          'Gewetensvorming',
+          'Duurzaam ondernemen',
+          'Sociaal contract'
+        ],
+        correct: 0,
+        explanation: 'Depersonalisering ontneemt mensen hun unieke identiteit: slachtoffers worden een nummer (ontmenselijking) en daders gaan anoniem op in een uniform (de-individuatie).'
+      },
+
+      // --- DEEL B: JUIST / ONJUIST VRAGEN (10 VRAGEN) ---
+      {
+        id: 19,
+        type: 'tf',
+        topic: 'Deel 1: Optieken',
+        question: 'Stelling: Alles wat juridisch toegestaan (legaal) is, is automatisch ook ethisch goed.',
+        correct: false,
+        explanation: 'Onjuist! Wetten en ethiek vallen niet altijd samen. Iets kan wettelijk toegestaan zijn (bv. extreme loonverschillen of vervuiling binnen oude normen) maar ethisch onrechtvaardig.'
+      },
+      {
+        id: 20,
+        type: 'tf',
+        topic: 'Deel 1: Waardenschaal',
+        question: 'Stelling: Een waardenschaal is de rangorde waarin iemand zijn waarden plaatst wanneer er een keuze gemaakt moet worden.',
+        correct: true,
+        explanation: 'Juist! Bij een dilemma bepaalt je persoonlijke waardenschaal welke waarde voor jou het zwaarst doorweegt.'
+      },
+      {
+        id: 21,
+        type: 'tf',
+        topic: 'Deel 1: Triple Bottom Line',
+        question: 'Stelling: In het 3 P-model (People, Planet, Profit) staat "Profit" voor het beschermen van de biodiversiteit en het klimaat.',
+        correct: false,
+        explanation: 'Onjuist! "Planet" staat voor milieu en klimaat; "Profit" staat voor economisch resultaat en winst.'
+      },
+      {
+        id: 22,
+        type: 'tf',
+        topic: 'Deel 2: Het geweten',
+        question: 'Stelling: Volgens de ethiek is het geweten volledig aangeboren en kan het niet verder gevormd of ontwikkeld worden.',
+        correct: false,
+        explanation: 'Onjuist! Het geweten groeit en wordt gevormd door opvoeding, ervaring, dialoog, onderwijs en zelfreflectie (gewetensvorming).'
+      },
+      {
+        id: 23,
+        type: 'tf',
+        topic: 'Deel 2: Gewetenswerking',
+        question: 'Stelling: Een afkeurend geweten uit zich na een verkeerde daad via schuldgevoel, spijt of wroeging.',
+        correct: true,
+        explanation: 'Juist! Het afkeurend geweten fungeert achteraf als een innerlijk alarmsignaal dat aanzet tot inkeer en herstel.'
+      },
+      {
+        id: 24,
+        type: 'tf',
+        topic: 'Deel 2: Kohlberg',
+        question: 'Stelling: In het conventionele niveau van Kohlberg redeneert iemand vooral vanuit de goedkeuring van zijn groep (stadium 3) of vanuit wet en orde (stadium 4).',
+        correct: true,
+        explanation: 'Juist! Het conventionele niveau richt zich op maatschappelijke verwachtingen, groepsnormen en geschreven wetten.'
+      },
+      {
+        id: 25,
+        type: 'tf',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Stelling: Pater Damiaan vertrok pas naar Molokai nadat hij eerst in Leuven een diploma geneeskunde had behaald.',
+        correct: false,
+        explanation: 'Onjuist! Damiaan had geen medisch diploma; hij was priester-missionaris bij de Congregatie van de Heilige Harten (Picpussen) en leerde zichzelf in de praktijk wonden verzorgen, bouwen en organiseren.'
+      },
+      {
+        id: 26,
+        type: 'tf',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Stelling: Na zijn dood op Molokai in 1889 werd het stoffelijk overschot van Pater Damiaan in 1936 overgebracht naar België (Leuven).',
+        correct: true,
+        explanation: 'Juist! In 1936 bracht het Belgische opleidingsschip Mercator zijn stoffelijk overschot naar België, waar hij in Leuven werd bijgezet.'
+      },
+      {
+        id: 27,
+        type: 'tf',
+        topic: 'Deel 4: Contextualisering',
+        question: 'Stelling: Het verhaal van SS-generaal Otto von Wächter toont aan dat ook een ogenschijnlijk liefhebbende vader en hoogopgeleide jurist in een toxische context kan uitgroeien tot een oorlogsmisdadiger.',
+        correct: true,
+        explanation: 'Juist! Otto von Wächter is het schoolvoorbeeld van contextualisering en de "banaliteit van het kwaad".'
+      },
+      {
+        id: 28,
+        type: 'tf',
+        topic: 'Deel 4: Mechanismen van kwaad',
+        question: 'Stelling: Fragmentatie betekent dat één persoon in zijn eentje de volledige verantwoordelijkheid voor een grote misdaad opeist.',
+        correct: false,
+        explanation: 'Onjuist! Fragmentatie betekent net dat een daad wordt opgesplitst in vele kleine deeltaken, zodat niemand zich persoonlijk verantwoordelijk voelt voor het geheel.'
+      },
+
+      // --- DEEL C: INVUL- & BEGRIPSVRAGEN (9 VRAGEN) ---
+      {
+        id: 29,
+        type: 'fill',
+        topic: 'Deel 1: Optieken',
+        question: 'Vul het juiste begrip in: Wanneer je bij een gebouw of schilderij enkel kijkt naar schoonheid, harmonie en vormgeving, hanteer je de __________ optiek.',
+        acceptedAnswers: ['esthetische', 'esthetische optiek', 'esthetisch'],
+        displayAnswer: 'esthetische (optiek)',
+        explanation: 'De esthetische optiek beoordeelt de werkelijkheid op basis van schoonheid (mooi versus lelijk).'
+      },
+      {
+        id: 30,
+        type: 'fill',
+        topic: 'Deel 1: Waardenconflicten',
+        question: 'Vul het juiste begrip in: Wanneer twee of meer waarden of optieken in een concrete situatie met elkaar botsen, spreken we van een __________.',
+        acceptedAnswers: ['waardenconflict', 'moreel dilemma', 'dilemma'],
+        displayAnswer: 'waardenconflict',
+        explanation: 'Een waardenconflict ontstaat wanneer waarden (bv. eerlijkheid vs. vriendschap, of economie vs. ethiek) niet tegelijk gerealiseerd kunnen worden.'
+      },
+      {
+        id: 31,
+        type: 'fill',
+        topic: 'Deel 1: Duurzaam ondernemen',
+        question: 'Vul het juiste begrip in: In de Donuteconomie van Kate Raworth vormt het __________ de binnenste grens (basisbehoeften zoals voedsel, onderwijs en gezondheidszorg).',
+        acceptedAnswers: ['sociaal fundament', 'het sociaal fundament'],
+        displayAnswer: 'sociaal fundament',
+        explanation: 'Het sociaal fundament is de binnenste ring van de donut; de buitenste ring heet het ecologisch plafond.'
+      },
+      {
+        id: 32,
+        type: 'fill',
+        topic: 'Deel 2: Kohlberg',
+        question: 'Vul het juiste niveau in: Volgens Lawrence Kohlberg redeneren jonge kinderen (3–7 jaar) vanuit straf, beloning en eigenbelang. Dit heet het __________ niveau.',
+        acceptedAnswers: ['pre-conventionele', 'preconventionele', 'pre-conventioneel', 'preconventioneel'],
+        displayAnswer: 'pre-conventionele (niveau)',
+        explanation: 'Het pre-conventionele niveau bestaat uit stadium 1 (straf en gehoorzaamheid) en stadium 2 (eigenbelang).'
+      },
+      {
+        id: 33,
+        type: 'fill',
+        topic: 'Deel 2: Kohlberg',
+        question: 'Vul het juiste begrip in: In stadium 5 van Kohlberg beschouwt men wetten als democratische afspraken tussen burgers om het samenleven te regelen. Dit stadium heet het __________.',
+        acceptedAnswers: ['sociaal contract', 'social contract'],
+        displayAnswer: 'sociaal contract',
+        explanation: 'Stadium 5 (Sociaal contract) behoort tot het post-conventionele niveau.'
+      },
+      {
+        id: 34,
+        type: 'fill',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Vul de juiste plaatsnaam in: Pater Damiaan zette zich van 1873 tot aan zijn dood in 1889 in voor de verstoten melaatsen op het Hawaïaanse eiland __________.',
+        acceptedAnswers: ['molokai', "moloka'i"],
+        displayAnswer: 'Molokai',
+        explanation: 'Op het afgesloten schiereiland Kalaupapa/Kalawao op Molokai werkte Damiaan zestien jaar lang tussen de melaatsen.'
+      },
+      {
+        id: 35,
+        type: 'fill',
+        topic: 'Deel 4: Benaderingen van het kwade',
+        question: 'Vul het juiste begrip in: Wanneer daders hun slechte daden goedpraten door ze voor te stellen als noodzakelijk of rechtvaardig, spreken we binnen ethisering van __________.',
+        acceptedAnswers: ['zelfrechtvaardiging'],
+        displayAnswer: 'zelfrechtvaardiging',
+        explanation: 'Zelfrechtvaardiging en diabolisering van het slachtoffer zijn de twee kenmerken van ethisering.'
+      },
+      {
+        id: 36,
+        type: 'fill',
+        topic: 'Deel 4: Mechanismen van kwaad',
+        question: 'Vul het juiste begrip in: De verslavende kick en roes om macht, dominantie en controle over anderen uit te oefenen noemen we __________.',
+        acceptedAnswers: ['machtswellust'],
+        displayAnswer: 'machtswellust',
+        explanation: 'Machtswellust is het derde mechanisme van kwaad gedrag (naast fragmentatie en depersonalisering).'
+      },
+      {
+        id: 37,
+        type: 'fill',
+        topic: 'Deel 4: Contextualisering',
+        question: 'Vul de titel van de film in: De Duitse film __________ (2008) toont hoe een klasexperiment rond autocratie ontspoort door groepsdruk, witte hemden en uitsluiting.',
+        acceptedAnswers: ['die welle', 'the wave'],
+        displayAnswer: 'Die Welle',
+        explanation: 'Die Welle (regie: Dennis Gansel) illustreert hoe snel groepsdynamiek en manipulatie gewone jongeren meeslepen.'
+      },
+
+      // --- DEEL D: OPEN VRAGEN & ETHISCHE CASUSSEN (8 VRAGEN) ---
+      {
+        id: 38,
+        type: 'open',
+        topic: 'Deel 1: Optieken & Waardenconflicten',
+        question: 'Casus: Een schoenenfabrikant kan zijn winst met 30% verhogen door een nieuwe lijm te gebruiken die goedkoper is, maar schadelijk is voor de gezondheid van de arbeiders en het milieu. Analyseer deze situatie vanuit de economische, juridische en ethische optiek.',
+        keywords: ['economisch', 'winst', 'kosten', 'juridisch', 'wet', 'regels', 'ethisch', 'gezondheid', 'milieu', 'menswaardig'],
+        modelAnswer: '1) Economische optiek: Kijkt naar winstmaximalisatie (+30%) en lagere productiekosten; vanuit deze optiek lijkt de lijm aantrekkelijk.\n2) Juridische optiek: Kijkt of deze lijm wettelijk toegestaan is volgens de milieu- en arbeidswetgeving.\n3) Ethische optiek: Kijkt naar menselijke waardigheid, gezondheid van arbeiders en zorg voor de schepping (Planet & People). Omdat de lijm mensen en natuur schaadt, is dit ethisch onaanvaardbaar, zelfs als het economisch rendabel of juridisch nog niet verboden zou zijn.'
+      },
+      {
+        id: 39,
+        type: 'open',
+        topic: 'Deel 1: Duurzaam ondernemen',
+        question: 'Leg aan de hand van de Donuteconomie van Kate Raworth uit wat er misloopt in onze samenleving als we onder het "sociaal fundament" zakken én wat er gebeurt als we boven het "ecologisch plafond" uitstijgen.',
+        keywords: ['sociaal fundament', 'tekort', 'basisbehoeften', 'ecologisch plafond', 'planeet', 'klimaat', 'veilige'],
+        modelAnswer: 'In de Donuteconomie ligt de veilige en rechtvaardige plaats voor de mens tussen twee grenzen:\n- Zakken we onder het sociaal fundament (de binnenring), dan is er een menselijk tekort: mensen hebben onvoldoende toegang tot voedsel, water, gezondheid, onderwijs, werk of inspraak.\n- Stijgen we boven het ecologisch plafond (de buitenring), dan nemen mensen te veel van de planeet en veroorzaken we klimaatverandering, verlies aan biodiversiteit en vervuiling.'
+      },
+      {
+        id: 40,
+        type: 'open',
+        topic: 'Deel 2: Gewetenswerking',
+        question: 'Beschrijf de drie manieren waarop het geweten werkt (overwegend, goedkeurend en afkeurend) aan de hand van één zelfgekozen voorbeeld (bv. een portefeuille vinden of een vriend verdedigen tegen pesten).',
+        keywords: ['overwegend', 'vooraf', 'goedkeurend', 'rust', 'afkeurend', 'schuldgevoel', 'spijt'],
+        modelAnswer: 'Voorbeeld: Je ziet dat een klasgenoot gepest wordt.\n1) Overwegend geweten (vóór de daad): Je denkt vooraf na: "Als ik niets doe, wordt hij gekwetst; als ik tussenbeide kom, riskeer ik zelf uitgelachen te worden, maar het is wel het juiste om te doen."\n2) Goedkeurend geweten (na een goede daad): Je komt voor hem op en voelt achteraf innerlijke rust, vrede en trots omdat je trouw bleef aan je waarden.\n3) Afkeurend geweten (na een slechte daad): Stel dat je wegloopt uit angst, dan krijg je achteraf spijt en een knagend schuldgevoel.'
+      },
+      {
+        id: 41,
+        type: 'open',
+        topic: 'Deel 2: Lawrence Kohlberg',
+        question: 'Leg het verschil uit tussen het conventionele niveau en het post-conventionele niveau van Lawrence Kohlberg. Illustreer dit met een concreet voorbeeld.',
+        keywords: ['conventioneel', 'groep', 'wet', 'orde', 'post-conventioneel', 'sociaal contract', 'universele', 'principes'],
+        modelAnswer: 'Op het conventionele niveau (stadium 3 & 4) laat iemand zich leiden door externe regels: de verwachtingen van de vriendengroep ("wat zullen anderen denken?") of het strikt volgen van geschreven wetten ("wet is wet").\nOp het post-conventionele niveau (stadium 5 & 6) denkt iemand kritisch en zelfstandig na vanuit universele ethische principes (menselijke waardigheid, rechtvaardigheid). Voorbeeld: Tijdens WOII was het volgens de wet verboden om Joden te verbergen (conventioneel: gehoorzamen), maar verzetsstrijders verborgen hen toch omdat mensenlevens redden een hoger universeel principe is (post-conventioneel, stadium 6).'
+      },
+      {
+        id: 42,
+        type: 'open',
+        topic: 'Deel 3: Pater Damiaan',
+        question: 'Hoe bracht Pater Damiaan in de praktijk wat Jezus bedoelt in de parabel van de Barmhartige Samaritaan, en hoe ging hij lijnrecht in tegen het mechanisme van "depersonalisering"?',
+        keywords: ['samaritaan', 'naaste', 'molokai', 'melaatsen', 'depersonalisering', 'waardigheid', 'wij melaatsen', 'zelfgave'],
+        modelAnswer: 'Net als de Barmhartige Samaritaan liep Damiaan niet voorbij aan de verstoten medemens, maar koos hij vrijwillig voor nabijheid en zorg op Molokai ("Voor wie kan ik een naaste zijn?").\nTerwijl de maatschappij melaatsen verbande en ontmenselijkte tot gevaarlijke outcasts (depersonalisering), gaf Damiaan hen hun menselijke waardigheid, naam, gemeenschap, muziek en zorg terug, en werd hij door zijn uitspraak "Wij melaatsen" één met hen.'
+      },
+      {
+        id: 43,
+        type: 'open',
+        topic: 'Deel 4: Benaderingen van het kwade',
+        question: 'Vergelijk "individualisering" en "contextualisering" als benaderingen van het kwade. Waarom is enkel individualiseren volgens de cursus een te eenzijdige verklaring?',
+        keywords: ['individualisering', 'diabolisering', 'monster', 'contextualisering', 'situatie', 'groepsdruk', 'autoriteit', 'milgram'],
+        modelAnswer: 'Individualisering legt de volledige oorzaak van het kwaad bij het karakter van de dader en stelt hem voor als een uniek monster (diabolisering). Dat is te eenzijdig omdat het ons ten onrechte geruststelt dat "gewone" mensen nooit kwaad zouden doen.\nContextualisering laat zien dat omstandigheden, groepsdruk en gehoorzaamheid aan autoriteit (zoals bij Otto von Wächter, het Milgram-experiment en Die Welle) ervoor kunnen zorgen dat ook heel gewone mensen tot vreselijke daden in staat zijn.'
+      },
+      {
+        id: 44,
+        type: 'open',
+        topic: 'Deel 4: Ethisering',
+        question: 'Verklaar hoe het mechanisme van "ethisering" werkte in de nazipropaganda (bv. de poster "Een Jood en een luis is de pest in uw huis"). Gebruik de termen zelfrechtvaardiging en diabolisering van het slachtoffer.',
+        keywords: ['ethisering', 'zelfrechtvaardiging', 'diabolisering', 'slachtoffer', 'ongedierte', 'geweten'],
+        modelAnswer: 'Bij ethisering wordt kwaad voorgesteld als iets "goeds" of "noodzakelijks". Door Joden in propaganda gelijk te stellen aan luizen of ziekteverwekkers (diabolisering van het slachtoffer), worden zij ontmenselijkt en voorgesteld als een gevaar voor de volksgezondheid. Daardoor konden daders vervolging en geweld goedpraten als "zelfverdediging" of "hygiënische plicht" (zelfrechtvaardiging) en werd hun geweten verdoofd.'
+      },
+      {
+        id: 45,
+        type: 'open',
+        topic: 'Deel 4: Mechanismen van kwaad gedrag',
+        question: 'Leg uit hoe de drie mechanismen van kwaad gedrag (fragmentatie, depersonalisering en machtswellust) samenwerken in de film "Die Welle".',
+        keywords: ['fragmentatie', 'deeltaken', 'depersonalisering', 'uniform', 'witte hemden', 'machtswellust', 'kick', 'groepsdruk'],
+        modelAnswer: '1) Depersonalisering: Door witte hemden te dragen, een groet in te voeren en iedereen gelijk te maken, verdwijnt de individuele identiteit (de-individuatie) en worden buitenstaanders buitengesloten.\n2) Fragmentatie: Elke leerling voert slechts een kleine deeltaak uit (een logo tekenen, stickers plakken, iemand de toegang weigeren), waardoor niemand het overzicht of de schuld voelt voor de escalatie.\n3) Machtswellust: De jongeren krijgen een kick van hun nieuwe macht en dominantie over anderen, waardoor het geweld steeds verder ontspoort.'
+      }
+    ];
+
+    // Bijhouden van behaalde punten per vraag-ID
+    const userScores = {};
+    let currentFilter = 'all';
+
+    // =========================================================================
+    // 3. RENDEREN VAN DE 45 TOETSVRAGEN
+    // =========================================================================
+    function renderQuestions() {
+      const container = document.getElementById('questions-container');
+      container.innerHTML = '';
+
+      const filtered = QUESTIONS.filter(q => currentFilter === 'all' || q.type === currentFilter);
+
+      filtered.forEach(q => {
+        const card = document.createElement('div');
+        card.id = `q-card-${q.id}`;
+        card.className = 'bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4 transition';
+
+        let typeLabel = '';
+        let badgeColor = '';
+        if (q.type === 'mc') {
+          typeLabel = 'Meerkeuzevraag';
+          badgeColor = 'bg-brand-50 text-brand-800 border-brand-200';
+        } else if (q.type === 'tf') {
+          typeLabel = 'Juist / Onjuist';
+          badgeColor = 'bg-amber-50 text-amber-800 border-amber-200';
+        } else if (q.type === 'fill') {
+          typeLabel = 'Begrip / Invulvraag';
+          badgeColor = 'bg-purple-50 text-purple-800 border-purple-200';
+        } else {
+          typeLabel = 'Open Vraag & Casus';
+          badgeColor = 'bg-emerald-50 text-emerald-800 border-emerald-200';
+        }
+
+        let interactionHtml = '';
+
+        // 1. Meerkeuze
+        if (q.type === 'mc') {
+          interactionHtml = `<div class="space-y-2.5">` +
+            q.options.map((opt, idx) => `
+              <button
+                onclick="answerMC(${q.id}, ${idx})"
+                id="mc-btn-${q.id}-${idx}"
+                class="w-full text-left p-3.5 rounded-xl border border-slate-200 hover:border-brand-600 hover:bg-brand-50/40 text-sm text-slate-800 transition flex items-start gap-3 cursor-pointer"
+              >
+                <span class="w-6 h-6 rounded-full bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  ${String.fromCharCode(65 + idx)}
+                </span>
+                <span>${opt}</span>
+              </button>
+            `).join('') +
+          `</div>`;
+        }
+
+        // 2. Juist / Onjuist
+        if (q.type === 'tf') {
+          interactionHtml = `
+            <div class="flex flex-wrap gap-3">
+              <button
+                onclick="answerTF(${q.id}, true)"
+                id="tf-btn-${q.id}-true"
+                class="flex-1 min-w-[140px] py-3 px-4 rounded-xl border border-slate-200 hover:border-emerald-600 hover:bg-emerald-50 text-sm font-semibold text-slate-800 transition cursor-pointer"
+              >
+                Juist
+              </button>
+              <button
+                onclick="answerTF(${q.id}, false)"
+                id="tf-btn-${q.id}-false"
+                class="flex-1 min-w-[140px] py-3 px-4 rounded-xl border border-slate-200 hover:border-rose-600 hover:bg-rose-50 text-sm font-semibold text-slate-800 transition cursor-pointer"
+              >
+                Onjuist
+              </button>
+            </div>
+          `;
+        }
+
+        // 3. Invulvraag
+        if (q.type === 'fill') {
+          interactionHtml = `
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input
+                type="text"
+                id="fill-input-${q.id}"
+                onkeydown="if(event.key==='Enter'){answerFill(${q.id});}"
+                placeholder="Typ hier het ontbrekende begrip..."
+                class="flex-1 px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-700"
+              />
+              <button
+                onclick="answerFill(${q.id})"
+                class="px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-900 text-white text-sm font-semibold transition cursor-pointer shrink-0"
+              >
+                Controleer antwoord
+              </button>
+            </div>
+          `;
+        }
+
+        // 4. Open vraag
+        if (q.type === 'open') {
+          interactionHtml = `
+            <div class="space-y-3">
+              <textarea
+                id="open-input-${q.id}"
+                rows="4"
+                placeholder="Schrijf hier je uitgebreide antwoord met argumenten en begrippen uit de les..."
+                class="w-full p-4 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-700"
+              ></textarea>
+              <div class="flex flex-wrap gap-2">
+                <button
+                  onclick="gradeOpenWithAI(${q.id})"
+                  id="open-btn-${q.id}"
+                  class="px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition cursor-pointer flex items-center gap-2"
+                >
+                  <span>Laat Gratis AI nakijken &amp; toon modelantwoord</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-slate-900 text-white font-bold text-xs flex items-center justify-center">
+                ${q.id}
+              </span>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-lg border ${badgeColor}">
+                ${typeLabel}
+              </span>
+              <span class="text-xs font-medium text-slate-500">${q.topic}</span>
+            </div>
+            <span id="q-status-${q.id}" class="text-xs font-bold text-slate-400">Nog niet beantwoord</span>
+          </div>
+
+          <p class="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
+            ${q.question}
+          </p>
+
+          ${interactionHtml}
+
+          <div id="feedback-${q.id}" class="hidden rounded-2xl p-4 text-sm leading-relaxed"></div>
+        `;
+
+        container.appendChild(card);
+      });
+    }
+
+    function filterQuestions(type) {
+      currentFilter = type;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-slate-900', 'text-white');
+        btn.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      const activeBtn = document.getElementById(`filter-${type}`);
+      activeBtn.classList.remove('bg-slate-100', 'text-slate-700');
+      activeBtn.classList.add('bg-slate-900', 'text-white');
+      renderQuestions();
+    }
+
+    // =========================================================================
+    // 4. BEOORDELINGSLOGICA VOOR ALLE VRAAGTYPES
+    // =========================================================================
+    function updateScoreUI() {
+      const totalQuestions = QUESTIONS.length;
+      const answeredCount = Object.keys(userScores).length;
+      const totalPoints = Object.values(userScores).reduce((sum, val) => sum + val, 0);
+      const roundedPoints = Math.round(totalPoints * 10) / 10;
+      const pct = Math.round((totalPoints / totalQuestions) * 100);
+
+      document.getElementById('score-display-mobile').textContent = `${roundedPoints} / ${totalQuestions}`;
+      document.getElementById('score-display-desktop').textContent = `${roundedPoints} / ${totalQuestions}`;
+      document.getElementById('quiz-progress-text').textContent = `Beantwoord: ${answeredCount} van ${totalQuestions} vragen`;
+      document.getElementById('quiz-percentage-text').textContent = `Behaalde score: ${roundedPoints}/${totalQuestions} (${pct}%)`;
+      document.getElementById('quiz-progress-bar').style.width = `${Math.min(100, Math.round((answeredCount / totalQuestions) * 100))}%`;
+    }
+
+    function answerMC(qId, selectedIdx) {
+      const q = QUESTIONS.find(item => item.id === qId);
+      const isCorrect = selectedIdx === q.correct;
+      userScores[qId] = isCorrect ? 1 : 0;
+
+      q.options.forEach((_, idx) => {
+        const btn = document.getElementById(`mc-btn-${qId}-${idx}`);
+        btn.classList.remove('border-emerald-600', 'bg-emerald-50', 'border-rose-600', 'bg-rose-50', 'ring-2', 'ring-emerald-500');
+        if (idx === q.correct) {
+          btn.classList.add('border-emerald-600', 'bg-emerald-50', 'font-semibold');
+        } else if (idx === selectedIdx && !isCorrect) {
+          btn.classList.add('border-rose-600', 'bg-rose-50');
+        }
+      });
+
+      const statusEl = document.getElementById(`q-status-${qId}`);
+      statusEl.textContent = isCorrect ? 'Juist (+1)' : 'Fout (0/1)';
+      statusEl.className = `text-xs font-bold ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}`;
+
+      const fb = document.getElementById(`feedback-${qId}`);
+      fb.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-950', 'bg-rose-50', 'border-rose-200', 'text-rose-950');
+      fb.classList.add('border', isCorrect ? 'bg-emerald-50' : 'bg-rose-50', isCorrect ? 'border-emerald-200' : 'border-rose-200', isCorrect ? 'text-emerald-950' : 'text-rose-950');
+      fb.innerHTML = `<strong>${isCorrect ? 'Uitstekend!' : 'Helaas, niet helemaal juist.'}</strong> ${q.explanation}`;
+
+      updateScoreUI();
+    }
+
+    function answerTF(qId, choice) {
+      const q = QUESTIONS.find(item => item.id === qId);
+      const isCorrect = choice === q.correct;
+      userScores[qId] = isCorrect ? 1 : 0;
+
+      const btnTrue = document.getElementById(`tf-btn-${qId}-true`);
+      const btnFalse = document.getElementById(`tf-btn-${qId}-false`);
+      [btnTrue, btnFalse].forEach(b => b.classList.remove('bg-emerald-100', 'border-emerald-600', 'bg-rose-100', 'border-rose-600'));
+
+      const chosenBtn = choice ? btnTrue : btnFalse;
+      if (isCorrect) {
+        chosenBtn.classList.add('bg-emerald-100', 'border-emerald-600');
+      } else {
+        chosenBtn.classList.add('bg-rose-100', 'border-rose-600');
+      }
+
+      const statusEl = document.getElementById(`q-status-${qId}`);
+      statusEl.textContent = isCorrect ? 'Juist (+1)' : 'Fout (0/1)';
+      statusEl.className = `text-xs font-bold ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}`;
+
+      const fb = document.getElementById(`feedback-${qId}`);
+      fb.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-950', 'bg-rose-50', 'border-rose-200', 'text-rose-950');
+      fb.classList.add('border', isCorrect ? 'bg-emerald-50' : 'bg-rose-50', isCorrect ? 'border-emerald-200' : 'border-rose-200', isCorrect ? 'text-emerald-950' : 'text-rose-950');
+      fb.innerHTML = `<strong>${isCorrect ? 'Correct!' : 'Niet juist.'}</strong> ${q.explanation}`;
+
+      updateScoreUI();
+    }
+
+    function normalizeText(str) {
+      return str.toLowerCase().trim().replace(/['".,!?-]/g, '').replace(/\s+/g, ' ');
+    }
+
+    function answerFill(qId) {
+      const q = QUESTIONS.find(item => item.id === qId);
+      const input = document.getElementById(`fill-input-${qId}`);
+      const val = normalizeText(input.value);
+
+      if (!val) {
+        const fb = document.getElementById(`feedback-${qId}`);
+        fb.classList.remove('hidden');
+        fb.className = 'rounded-2xl p-4 text-sm bg-amber-50 border border-amber-200 text-amber-900';
+        fb.textContent = 'Vul eerst een begrip in voordat je controleert.';
+        return;
+      }
+
+      const isCorrect = q.acceptedAnswers.some(ans => normalizeText(ans) === val || val.includes(normalizeText(ans)));
+      userScores[qId] = isCorrect ? 1 : 0;
+
+      const statusEl = document.getElementById(`q-status-${qId}`);
+      statusEl.textContent = isCorrect ? 'Juist (+1)' : 'Fout (0/1)';
+      statusEl.className = `text-xs font-bold ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}`;
+
+      const fb = document.getElementById(`feedback-${qId}`);
+      fb.className = `rounded-2xl p-4 text-sm border leading-relaxed ${isCorrect ? 'bg-emerald-50 border-emerald-200 text-emerald-950' : 'bg-rose-50 border-rose-200 text-rose-950'}`;
+      fb.innerHTML = `
+        <strong>${isCorrect ? 'Helemaal juist!' : `Niet helemaal. Het juiste begrip is: "${q.displayAnswer}".`}</strong><br />
+        ${q.explanation}
+      `;
+
+      updateScoreUI();
+    }
+
+    async function gradeOpenWithAI(qId) {
+      const q = QUESTIONS.find(item => item.id === qId);
+      const textarea = document.getElementById(`open-input-${qId}`);
+      const studentAnswer = textarea.value.trim();
+      const fb = document.getElementById(`feedback-${qId}`);
+      const btn = document.getElementById(`open-btn-${qId}`);
+
+      if (!studentAnswer) {
+        fb.className = 'rounded-2xl p-4 text-sm bg-amber-50 border border-amber-200 text-amber-900';
+        fb.textContent = 'Typ eerst je eigen poging in het tekstvak hierboven; daarna kijkt de AI je antwoord na en toont het modelantwoord.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerHTML = `<span>AI analyseert je antwoord...</span>`;
+
+      // Semantische analyse op basis van kernbegrippen + poging tot live keyless AI feedback
+      const lowerAns = studentAnswer.toLowerCase();
+      const matchedKeywords = q.keywords.filter(kw => lowerAns.includes(kw.toLowerCase()));
+      const missingKeywords = q.keywords.filter(kw => !lowerAns.includes(kw.toLowerCase()));
+
+      let ratio = matchedKeywords.length / Math.max(3, Math.ceil(q.keywords.length * 0.65));
+      if (studentAnswer.length < 25) ratio *= 0.5;
+      ratio = Math.min(1, Math.max(0, ratio));
+      const awarded = Math.round(ratio * 10) / 10;
+      userScores[qId] = awarded;
+
+      let aiComment = '';
+      try {
+        const prompt = `Je bent een vriendelijke Vlaamse leerkracht godsdienst 5de jaar. Beoordeel kort in 3 zinnen het antwoord van een leerling.\nVraag: ${q.question}\nModelantwoord: ${q.modelAnswer}\nAntwoord leerling: ${studentAnswer}\nGeef opbouwende feedback in het Nederlands.`;
+        const liveReply = await fetchKeylessAI(prompt, 4500);
+        if (liveReply) {
+          aiComment = liveReply;
+        }
+      } catch (e) {
+        // Fallback naar lokale intelligente feedback
+      }
+
+      if (!aiComment) {
+        if (awarded >= 0.8) {
+          aiComment = `Sterk antwoord! Je hebt de belangrijkste kernbegrippen (${matchedKeywords.slice(0, 4).join(', ')}) goed verwerkt en helder geargumenteerd.`;
+        } else if (awarded >= 0.4) {
+          aiComment = `Goede aanzet! Je gebruikt al enkele juiste elementen (${matchedKeywords.join(', ') || 'basisredenering'}), maar je kunt je antwoord nog versterken door ook begrippen zoals "${missingKeywords.slice(0, 3).join(', ')}" expliciet uit te leggen.`;
+        } else {
+          aiComment = `Je antwoord is nog wat te kort of mist de specifieke vakbegrippen uit de les. Kijk goed naar het modelantwoord hieronder en probeer begrippen als "${missingKeywords.slice(0, 3).join(', ')}" te gebruiken.`;
+        }
+      }
+
+      const statusEl = document.getElementById(`q-status-${qId}`);
+      statusEl.textContent = `AI-score: ${awarded} / 1`;
+      statusEl.className = `text-xs font-bold ${awarded >= 0.7 ? 'text-emerald-700' : 'text-amber-700'}`;
+
+      fb.className = 'rounded-2xl p-5 text-sm border border-emerald-200 bg-emerald-50/70 text-slate-900 space-y-3 leading-relaxed';
+      fb.innerHTML = `
+        <div class="bg-white p-3.5 rounded-xl border border-emerald-200">
+          <p class="font-bold text-emerald-900 mb-1">AI-Beoordeling (${awarded} / 1 punt):</p>
+          <p class="text-slate-700">${escapeHtml(aiComment)}</p>
+        </div>
+        <div>
+          <p class="font-bold text-slate-900 mb-1">Modelantwoord ter vergelijking:</p>
+          <p class="text-slate-700 whitespace-pre-line">${escapeHtml(q.modelAnswer)}</p>
+        </div>
+      `;
+
+      btn.disabled = false;
+      btn.innerHTML = `<span>Opnieuw laten nakijken door AI</span>`;
+      updateScoreUI();
+    }
+
+    function resetQuiz() {
+      Object.keys(userScores).forEach(k => delete userScores[k]);
+      document.getElementById('final-report-box').classList.add('hidden');
+      renderQuestions();
+      updateScoreUI();
+    }
+
+    function showFinalReport() {
+      const box = document.getElementById('final-report-box');
+      const content = document.getElementById('final-report-content');
+      const advice = document.getElementById('final-report-advice');
+
+      const calcCat = (type) => {
+        const list = QUESTIONS.filter(q => q.type === type);
+        const pts = list.reduce((acc, q) => acc + (userScores[q.id] || 0), 0);
+        return { pts: Math.round(pts * 10) / 10, max: list.length };
+      };
+
+      const mc = calcCat('mc');
+      const tf = calcCat('tf');
+      const fill = calcCat('fill');
+      const open = calcCat('open');
+      const totalPts = Math.round((mc.pts + tf.pts + fill.pts + open.pts) * 10) / 10;
+      const pct = Math.round((totalPts / QUESTIONS.length) * 100);
+
+      content.innerHTML = `
+        <div class="bg-white/10 p-4 rounded-2xl">
+          <p class="text-xs text-slate-300">Meerkeuzevragen</p>
+          <p class="text-xl font-bold text-white mt-1">${mc.pts} / ${mc.max}</p>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl">
+          <p class="text-xs text-slate-300">Juist / Onjuist</p>
+          <p class="text-xl font-bold text-white mt-1">${tf.pts} / ${tf.max}</p>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl">
+          <p class="text-xs text-slate-300">Begrippen &amp; Invul</p>
+          <p class="text-xl font-bold text-white mt-1">${fill.pts} / ${fill.max}</p>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl">
+          <p class="text-xs text-slate-300">Open Casusvragen</p>
+          <p class="text-xl font-bold text-white mt-1">${open.pts} / ${open.max}</p>
+        </div>
+      `;
+
+      let msg = `Totaalscore: ${totalPts} op 45 (${pct}%). `;
+      if (pct >= 80) {
+        msg += 'Schitterend resultaat! Je beheerst de leerstof over goed en kwaad, Kohlberg, Pater Damiaan en de mechanismen van het kwade tot in de puntjes.';
+      } else if (pct >= 55) {
+        msg += 'Goede basis! Herhaal nog even de onderdelen waar je punten liet liggen in de Mega Samenvatting of stel gerichte vragen aan de AI Studiecoach.';
+      } else {
+        msg += 'Neem eerst rustig de Mega Samenvatting door (of maak nog de overige onbeantwoorde vragen) en gebruik de Gratis AI Coach om moeilijke begrippen uit te leggen.';
+      }
+
+      advice.textContent = msg;
+      box.classList.remove('hidden');
+      box.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 5. HYBRIDE GRATIS AI-ENGINE (GEEN API-SLEUTEL NODIG, ALTIJD WERKEND)
+    // =========================================================================
+    const COURSE_SYSTEM_CONTEXT = `Je bent een deskundige, warme Vlaamse leerkracht godsdienst (5de jaar secundair) voor het thema "Het is schoon een goed mens te zijn: Over de complexiteit tussen goed en kwaad".
+Je antwoordt altijd in helder, gestructureerd Nederlands op basis van deze exacte leerstof:
+1. Op zoek naar het goede: Ethiek (5 vragen: wie bepaalt goed/kwaad, hoe, historisch, cultureel, bestaat het?), Waarden (abstracte idealen), Normen (concrete gedragsregels), Waardenschaal (hiërarchie), 4 Optieken (economisch, juridisch, esthetisch, ethisch), Waardenconflicten (bv. ontslag werknemer, Robin Hood, gevechtsvliegtuigen), Duurzaam ondernemen (Donuteconomie van Kate Raworth met sociaal fundament en ecologisch plafond; 3 P's People-Planet-Profit; ESG; voorbeelden Torfs, Triodos Bank, Tony's Chocolonely).
+2. Het geweten & Kohlberg: Geweten (engeltje/duiveltje, gewetensvorming), 3 functies van gewetenswerking (overwegend vóór de daad, goedkeurend na goede daad, afkeurend na foute daad), Lawrence Kohlberg (Pre-conventioneel: 1 straf/gehoorzaamheid, 2 eigenbelang; Conventioneel: 3 goede jongen/braaf meisje, 4 wet & orde; Post-conventioneel: 5 sociaal contract, 6 universele ethische principes), Barmhartige Samaritaan (stadium 6).
+3. Pater Damiaan (Jozef De Veuster, 1840 Tremelo - 1889 Molokai): Picpussen (Leuven/Parijs), Hawaï (1864), Kalaupapa/Kalawao op Molokai (1873), "Wij melaatsen" (1878), zelf besmet met lepra (kokend water op linkervoet), gestorven 15 april 1889, 1936 terug naar Leuven met Mercator, zalig 1995/1996, Grootste Belg 2005, heilig 2009 door Benedictus XVI, Damiaanactie vandaag (Respect, Volharding, Samenwerking tegen lepra en tbc).
+4. Verlos ons van het kwade: Boetsja, vluchtelingen Brussel; 3 Benaderingen van het kwade: Individualisering (individuele verantwoordelijkheid, diabolisering van de dader, stereotypering, propaganda zoals Der ewige Jude), Contextualisering (Otto von Wächter, Milgram-experiment 65% tot 450V, film Die Welle), Ethisering (zelfrechtvaardiging, diabolisering van het slachtoffer); 3 Mechanismen van kwaad gedrag: Fragmentatie (deeltaken), Depersonalisering (ontmenselijking slachtoffer zoals kampnummer 1126692 + de-individuatie dader via uniformen), Machtswellust (kick van macht).`;
+
+    async function fetchKeylessAI(userPrompt, timeoutMs = 5500) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+      try {
+        const response = await fetch('https://text.pollinations.ai/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: controller.signal,
+          body: JSON.stringify({
+            messages: [
+              { role: 'system', content: COURSE_SYSTEM_CONTEXT },
+              { role: 'user', content: userPrompt }
+            ],
+            model: 'openai',
+            private: true
+          })
+        });
+        clearTimeout(timer);
+        if (!response.ok) return null;
+        const text = await response.text();
+        return text && text.trim().length > 15 ? text.trim() : null;
+      } catch (err) {
+        clearTimeout(timer);
+        return null;
+      }
+    }
+
+    // Ingebouwde semantische kennisbank voor gegarandeerde 100% werking (ook offline/firewall)
+    function generateBuiltInCourseAIResponse(question) {
+      const q = question.toLowerCase();
+
+      if (q.includes('kohlberg') || q.includes('stadia') || q.includes('conventioneel') || q.includes('morele ontwikkeling')) {
+        return `**De morele ontwikkeling volgens Lawrence Kohlberg** bestaat uit 3 niveaus en 6 stadia:\n\n` +
+          `1. **Pre-conventioneel niveau (ca. 3–7 jaar):** Focus op externe gevolgen voor jezelf.\n` +
+          `   • *Stadium 1 (Straf en gehoorzaamheid):* Je volgt regels om straf te vermijden.\n` +
+          `   • *Stadium 2 (Eigenbelang):* "Voor wat, hoort wat" — wat levert het mij op?\n\n` +
+          `2. **Conventioneel niveau (ca. 8–13 jaar & veel volwassenen):** Focus op de groep en de wet.\n` +
+          `   • *Stadium 3 (Goede jongen / braaf meisje):* Je doet wat je vriendengroep of familie goedkeurt.\n` +
+          `   • *Stadium 4 (Wet en orde):* Wetten en regels moeten nageleefd worden om orde te bewaren.\n\n` +
+          `3. **Post-conventioneel niveau (volwassenheid):** Focus op eigen kritisch geweten en universele waarden.\n` +
+          `   • *Stadium 5 (Sociaal contract):* Wetten zijn afspraken die veranderd mogen worden als ze onrechtvaardig zijn.\n` +
+          `   • *Stadium 6 (Universele ethische principes):* Handelen vanuit menselijke waardigheid en naastenliefde, desnoods tegen de wet of publieke opinie in (zoals **Pater Damiaan** en de **Barmhartige Samaritaan**).`;
+      }
+
+      if (q.includes('optiek') || q.includes('robin hood') || q.includes('waardenconflict')) {
+        return `**De 4 optieken** zijn vier verschillende brillen waarmee we naar een situatie kijken:\n\n` +
+          `• **Economische optiek:** Kijkt naar winst, kosten, baten en efficiëntie (*Wat levert het op?*).\n` +
+          `• **Juridische optiek:** Kijkt naar wetten, regels en strafbaarheid (*Mag het volgens de wet?*).\n` +
+          `• **Esthetische optiek:** Kijkt naar schoonheid, kunst en vormgeving (*Is het mooi?*).\n` +
+          `• **Ethische optiek:** Kijkt naar goed en kwaad, menselijke waardigheid en zorg voor mens en milieu (*Is het menswaardig?*).\n\n` +
+          `**Toepassing op Robin Hood:** Volgens de *juridische optiek* is Robin Hood fout omdat stelen bij wet verboden is. Volgens de *ethische optiek* handelt hij vanuit sociale rechtvaardigheid om hongerende armen te helpen tegen onrechtvaardige belastingen. Die botsing noemen we een **waardenconflict**.`;
+      }
+
+      if (q.includes('waarde') || q.includes('norm') || q.includes('waardenschaal')) {
+        return `Het verschil tussen deze drie kernbegrippen is heel belangrijk voor je toets:\n\n` +
+          `• **Waarden** zijn algemene, abstracte idealen die we belangrijk vinden (bv. *eerlijkheid, respect, vriendschap, solidariteit*).\n` +
+          `• **Normen** zijn concrete gedragsregels die uit die waarden voortvloeien (bv. uit *eerlijkheid* volgt de norm: *"Je brengt een gevonden portefeuille terug"*).\n` +
+          `• **Waardenschaal** is jouw persoonlijke rangorde (hiërarchie) van waarden: welke waarde zet jij bovenaan als twee waarden met elkaar botsen?`;
+      }
+
+      if (q.includes('geweten') || q.includes('overwegend') || q.includes('goedkeurend') || q.includes('afkeurend')) {
+        return `Het **geweten** is het innerlijke kompas waarmee we ons handelen beoordelen op goed en kwaad (vaak afgebeeld als een engeltje en een duiveltje op onze schouders). Het werkt op drie manieren:\n\n` +
+          `1. **Overwegend geweten (vóór de daad):** Wikt en weegt vooraf wat de juiste keuze is.\n` +
+          `2. **Goedkeurend geweten (na een goede daad):** Geeft innerlijke rust, vrede en voldoening.\n` +
+          `3. **Afkeurend geweten (na een foute daad):** Geeft schuldgevoel, spijt of wroeging, als signaal om je fout te herstellen.`;
+      }
+
+      if (q.includes('damiaan') || q.includes('molokai') || q.includes('lepra') || q.includes('tremelo')) {
+        return `**Jozef "Damiaan" De Veuster (1840–1889)** is het grote praktijkvoorbeeld van radicale zelfgave en post-conventionele moraal (Kohlberg stadium 6):\n\n` +
+          `• **Afkomst:** Geboren op 3 januari 1840 in Tremelo-Ninde, ingetreden bij de Picpussen (Congregatie van de Heilige Harten) en vernoemd naar de heilige arts Damianus.\n` +
+          `• **Molokai (1873–1889):** Hij ging vrijwillig naar het geïsoleerde lepra-schiereiland Kalaupapa/Kalawao op Molokai. Hij bouwde huizen, waterleidingen, weeshuizen, verzorgde wonden en richtte een muziekfanfare op.\n` +
+          `• **"Wij melaatsen" (1878):** Hij identificeerde zich volledig met de verstoten zieken. Rond 1884–1885 ontdekte hij dat hij zelf lepra had (hij voelde geen kokend water op zijn linkervoet). Hij stierf op 15 april 1889.\n` +
+          `• **Vandaag:** In 2009 heilig verklaard. De **Damiaanactie** strijdt vandaag wereldwijd tegen lepra en tbc vanuit **Respect, Volharding en Samenwerking**.`;
+      }
+
+      if (q.includes('depersonalisering') || q.includes('fragmentatie') || q.includes('machtswellust') || q.includes('mechanisme')) {
+        return `De **drie mechanismen van kwaad gedrag** (zoals getoond in de film *Die Welle*) zijn:\n\n` +
+          `1. **Fragmentatie:** Een schadelijke handeling opsplitsen in kleine, onschuldig lijkende deeltaken. Niemand voelt zich verantwoordelijk voor het grote geheel.\n` +
+          `2. **Depersonalisering:** De unieke persoonlijkheid wegnemen. Bij het *slachtoffer* leidt dit tot ontmenselijking (bv. kampnummer \`1126692\` in plaats van een naam); bij de *dader* leidt dit tot de-individuatie (anoniem opgaan in een uniform of witte hemden).\n` +
+          `3. **Machtswellust:** De verslavende kick en roes om macht en controle over anderen uit te oefenen, waardoor het geweld steeds verder escaleert.`;
+      }
+
+      if (q.includes('individualisering') || q.includes('contextualisering') || q.includes('ethisering') || q.includes('milgram') || q.includes('wächter') || q.includes('welle')) {
+        return `De **drie benaderingen van het kwade** verklaren hoe kwaad ontstaat:\n\n` +
+          `1. **Individualisering:** De schuld ligt volledig bij het individu (*diabolisering van de dader* als een monster). Gevolg: stereotypering en propaganda (zoals *Der ewige Jude*).\n` +
+          `2. **Contextualisering:** De situatie, groepsdruk en gehoorzaamheid aan autoriteit drijven gewone mensen tot kwaad. Voorbeelden: SS-generaal **Otto von Wächter**, het **Milgram-experiment** (waarbij 65% tot 450V ging op bevel van de onderzoeker) en de film **Die Welle**.\n` +
+          `3. **Ethisering:** Kwaad wordt voorgesteld als "goed" of "nodig" via **zelfrechtvaardiging** en **diabolisering van het slachtoffer** (bv. antisemitische propaganda die Joden gelijkstelt aan ongedierte).`;
+      }
+
+      if (q.includes('donut') || q.includes('duurzaam') || q.includes('profit') || q.includes('esg') || q.includes('torfs') || q.includes('triodos')) {
+        return `Bij **duurzaam en ethisch ondernemen** horen drie modellen uit de les:\n\n` +
+          `• **Donuteconomie (Kate Raworth):** De groene ring tussen het *sociaal fundament* (basisrechten zoals voedsel, onderwijs en loon) en het *ecologisch plafond* (planetaire grenzen zoals klimaat en biodiversiteit) is de veilige en rechtvaardige plaats voor de mens.\n` +
+          `• **Triple Bottom Line (3 P's):** Evenwicht tussen **People** (mensen), **Planet** (aarde) en **Profit** (resultaat). Samen vormen ze *Sustainability* (duurzaamheid).\n` +
+          `• **ESG:** *Environment* (milieu), *Social* (sociaal beleid) en *Governance* (integer bestuur). Voorbeelden: **Schoenen Torfs**, **Triodos Bank** en **Tony's Chocolonely**.`;
+      }
+
+      if (q.includes('oefenvraag') || q.includes('casus') || q.includes('test mij')) {
+        return `Hier is een mooie **examencasuses om op te oefenen**:\n\n` +
+          `*Casus:* Tijdens een groepswerk in de klas wordt één stille leerling door de groep stelselmatig genegeerd en belachelijk gemaakt via een gedeelde chatgroep. Iedereen stuurt maar één klein berichtje of lacht gewoon mee. Niemand voelt zich schuldig.\n\n` +
+          `**Vraag:** Welke twee mechanismen van kwaad gedrag herken je hier, en op welk niveau van Kohlberg handelen de meelopers? *(Tip: denk aan fragmentatie, depersonalisering en Kohlberg stadium 3!)*`;
+      }
+
+      return `Goede vraag! Binnen het thema **"Het is schoon een goed mens te zijn"** draait alles om de spanning tussen goed en kwaad:\n\n` +
+        `• **Ethiek & Optieken:** We maken keuzes op basis van waarden, normen en onze waardenschaal, waarbij de *ethische optiek* (menswaardigheid) soms botst met de *economische* of *juridische optiek*.\n` +
+        `• **Geweten & Kohlberg:** Ons geweten helpt ons vóór, tijdens en na een daad, en groeit van straf/eigenbelang (pre-conventioneel) naar groepsnormen/wet (conventioneel) en universele principes (post-conventioneel, zoals **Pater Damiaan**).\n` +
+        `• **Het kwade begrijpen:** Kwaad wordt verklaard via *individualisering*, *contextualisering* (Milgram, Die Welle) en *ethisering*, en werkt via *fragmentatie*, *depersonalisering* en *machtswellust*.\n\n` +
+        `Wil je dat ik een van deze onderdelen verder uitdiep of een concreet voorbeeld geef?`;
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function formatAIMarkdown(text) {
+      let html = escapeHtml(text);
+      html = html.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+      html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
+      html = html.replace(/`(.*?)`/g, '<code class="bg-slate-100 px-1.5 py-0.5 rounded text-xs font-mono">$1</code>');
+      html = html.replace(/\n/g, '<br />');
+      return html;
+    }
+
+    function appendChatMessage(sender, text) {
+      const chatBox = document.getElementById('chat-messages');
+      const wrapper = document.createElement('div');
+
+      if (sender === 'user') {
+        wrapper.className = 'flex items-start justify-end gap-3';
+        wrapper.innerHTML = `
+          <div class="bg-brand-800 text-white rounded-2xl rounded-tr-none p-4 shadow-sm text-sm max-w-2xl leading-relaxed">
+            ${escapeHtml(text)}
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center font-bold text-xs shrink-0">
+            Jij
+          </div>
+        `;
+      } else {
+        wrapper.className = 'flex items-start gap-3 max-w-3xl';
+        wrapper.innerHTML = `
+          <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center font-bold text-sm shrink-0">
+            AI
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-4 shadow-sm text-sm text-slate-800 leading-relaxed">
+            ${formatAIMarkdown(text)}
+          </div>
+        `;
+      }
+
+      chatBox.appendChild(wrapper);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    async function handleChatSubmit(event) {
+      event.preventDefault();
+      const input = document.getElementById('chat-input');
+      const btn = document.getElementById('chat-submit-btn');
+      const text = input.value.trim();
+      if (!text) return;
+
+      appendChatMessage('user', text);
+      input.value = '';
+      btn.disabled = true;
+      btn.textContent = 'Bezig...';
+
+      // Tijdelijke typ-indicator
+      const chatBox = document.getElementById('chat-messages');
+      const typingId = 'ai-typing-' + Date.now();
+      const typingDiv = document.createElement('div');
+      typingDiv.id = typingId;
+      typingDiv.className = 'flex items-center gap-3 text-xs text-slate-500';
+      typingDiv.innerHTML = `
+        <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center font-bold text-sm">AI</div>
+        <div class="bg-white border border-slate-200 px-4 py-3 rounded-2xl">De AI-coach formuleert een helder antwoord...</div>
+      `;
+      chatBox.appendChild(typingDiv);
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      // Eerst proberen we de gratis keyless live AI, met gegarandeerde terugval op de ingebouwde Cursus-AI
+      let reply = await fetchKeylessAI(text, 5500);
+      if (!reply) {
+        reply = generateBuiltInCourseAIResponse(text);
+      }
+
+      const typingEl = document.getElementById(typingId);
+      if (typingEl) typingEl.remove();
+
+      appendChatMessage('ai', reply);
+      btn.disabled = false;
+      btn.textContent = 'Verstuur';
+    }
+
+    function askQuickPrompt(promptText) {
+      const input = document.getElementById('chat-input');
+      input.value = promptText;
+      handleChatSubmit(new Event('submit'));
+    }
+
+    function clearChat() {
+      const chatBox = document.getElementById('chat-messages');
+      chatBox.innerHTML = `
+        <div class="flex items-start gap-3 max-w-3xl">
+          <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center font-bold text-sm shrink-0">AI</div>
+          <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none p-4 shadow-sm text-sm text-slate-800 leading-relaxed">
+            Gesprek gewist! Stel gerust een nieuwe vraag over de leerstof van Godsdienst 5de jaar.
+          </div>
+        </div>
+      `;
+    }
+
+    // Initialisatie bij het laden van de pagina
+    window.addEventListener('DOMContentLoaded', () => {
+      renderQuestions();
+      updateScoreUI();
+    });
+  </script>
+</body>
+</html>
